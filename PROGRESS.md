@@ -3134,3 +3134,19 @@ Main started at 2427395 (docs only). No code or workflow changes in this run.
 
 ### Needs Emily
 - Unchanged: Team ID, confirm bundle ID `com.emilykenney.selvo`, App Store Connect app record, API key, the four secrets, then run the TestFlight workflow by hand; run `./scripts/demo.sh` on your Mac; the two open design decisions (telling the three suggestions apart without reading; Listen's server fallback).
+
+## 2026-12-01, build run 4 (13:55 to about 14:30 Central): Xcode 27 test job hit a Simulator install flake; green on rerun; no changes
+
+Main started at 096197c (docs only). No code or workflow changes in this run.
+
+### Verified, and how
+- 096197c: CI https://github.com/emily-bradley/personalized_communication_companion/actions/runs/46708930273 green on all five jobs, including `scripts/demo.sh` (Xcode 16 and Xcode 26) on macos-15.
+- Xcode 27 push run https://github.com/emily-bradley/personalized_communication_companion/actions/runs/46708930122 attempt 1: `scripts/demo.sh (Xcode 27)` green; `Build and test (Xcode 27, iOS 27 Simulator)` red because the Simulator reported the app and the UI test runner as "unknown to FrontBoard" (install did not land; no test ran, nothing compiled differently). Reading taken: runner flake on a docs-only commit, so rerun failed jobs once before changing anything. Attempt 2: the test job is green. Job conclusions and logs via `gh api`.
+- Today's scheduled Xcode 27 run has not fired yet (recent ones start between 19:30 and 23:30 UTC).
+- No open issues, no unchecked PLAN.md items, `Config/Signing.xcconfig` still reads `DEVELOPMENT_TEAM = [EMILY_TEAM_ID]`. No screens changed, so no screenshots were reviewed again.
+
+### Next
+- If the FrontBoard install flake comes back on the Xcode 27 test job more than once in a week, add an install retry or a Simulator erase before testing in that job. Check today's scheduled Xcode 27 run in a later run. TestFlight upload once Emily adds her Team ID and the secrets. Later runs fix only red CI or demo-blocking bugs.
+
+### Needs Emily
+- Unchanged: Team ID, confirm bundle ID `com.emilykenney.selvo`, App Store Connect app record, API key, the four secrets, then run the TestFlight workflow by hand; run `./scripts/demo.sh` on your Mac; the two open design decisions (telling the three suggestions apart without reading; Listen's server fallback).
