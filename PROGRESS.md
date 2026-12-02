@@ -3251,3 +3251,17 @@ Main started at 879d444 (docs only). No code or workflow changes in this run.
 
 ### Needs Emily
 - Unchanged: Team ID, confirm bundle ID `com.emilykenney.selvo`, App Store Connect app record, API key, the four secrets, then run the TestFlight workflow by hand; run `./scripts/demo.sh` on your Mac; the two open design decisions (telling the three suggestions apart without reading; Listen's server fallback).
+
+## 2026-12-02, build run 6 (17:55 to about 18:00 Central): main green on every job; no changes
+
+Main started at 50b557d (docs only). No code or workflow changes in this run.
+
+### Verified, and how
+- 50b557d: CI https://github.com/emily-bradley/personalized_communication_companion/actions/runs/46979807058 green on all five jobs, including `scripts/demo.sh` (Xcode 16 and Xcode 26) on macos-15. Xcode 27 push run https://github.com/emily-bradley/personalized_communication_companion/actions/runs/46979806571 green, including `scripts/demo.sh (Xcode 27)` and the iOS 27 test job (the iOS 26.2 job runs only on schedule, so it was skipped). Job conclusions via `gh api`.
+- No open issues, no unchecked PLAN.md items, `Config/Signing.xcconfig` still reads `DEVELOPMENT_TEAM = [EMILY_TEAM_ID]`. No screens changed, so no screenshots were reviewed again.
+
+### Next
+- If the FrontBoard install flake comes back on the Xcode 27 test job more than once in a week, add an install retry in that job. TestFlight upload once Emily adds her Team ID and the secrets. Later runs fix only red CI or demo-blocking bugs.
+
+### Needs Emily
+- Unchanged: Team ID, confirm bundle ID `com.emilykenney.selvo`, App Store Connect app record, API key, the four secrets, then run the TestFlight workflow by hand; run `./scripts/demo.sh` on your Mac; the two open design decisions (telling the three suggestions apart without reading; Listen's server fallback).
