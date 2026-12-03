@@ -3284,3 +3284,18 @@ Main started at 5b2f4fd (docs only, green on every push job yesterday). No code 
 
 ### Needs Emily
 - Unchanged: Team ID, confirm bundle ID `com.emilykenney.selvo`, App Store Connect app record, API key, the four secrets, then run the TestFlight workflow by hand; run `./scripts/demo.sh` on your Mac; the two open design decisions (telling the three suggestions apart without reading; Listen's server fallback).
+
+## 2026-12-03, build run 2 (09:55 to about 11:25 Central): main green on every push job; no changes
+
+Main started at 5b2f4fd and moved to 8e255ae when run 1 pushed its notes during this run. No code or workflow changes in this run.
+
+### Verified, and how
+- Watched today's scheduled Xcode 27 run https://github.com/emily-bradley/personalized_communication_companion/actions/runs/47107147363 to its end: attempt 4 of the iOS 26.2 job was cancelled at the 1h35m job limit (annotation "The job has exceeded the maximum execution time"), no log kept. I read attempt 2's log myself and agree with run 1: demo.sh printed "Using the iOS 26.2 Simulator" and passed, and Listen failed only on "on device: false" on that runner. Same runner image (xcode-27-arm64 20261123.0387.2) and iOS 26.2 runtime (23C54) as yesterday's green run, so the host, not Selvo. As run 1 said, I did not rerun it again.
+- 8e255ae: CI https://github.com/emily-bradley/personalized_communication_companion/actions/runs/47155115735 green on all five jobs, including `scripts/demo.sh` (Xcode 16 and Xcode 26) on macos-15. Xcode 27 push run https://github.com/emily-bradley/personalized_communication_companion/actions/runs/47155115727 green, including `scripts/demo.sh (Xcode 27)` and the iOS 27 test job (the iOS 26.2 job is skipped on push). Job conclusions via `gh api`.
+- No open issues, no unchecked PLAN.md items, `Config/Signing.xcconfig` still reads `DEVELOPMENT_TEAM = [EMILY_TEAM_ID]`. No screens changed, so no screenshots were reviewed again.
+
+### Next
+- Check the Dec 4 scheduled Xcode 27 run (10:17 UTC). Fix first only if the iOS 26.2 job fails with a Selvo error; for runner losses, timeouts or "on device: false", note it and move on. If runner problems keep coming on most days, consider running the iOS 26.2 job weekly. TestFlight upload once Emily adds her Team ID and the secrets.
+
+### Needs Emily
+- Unchanged: Team ID, confirm bundle ID `com.emilykenney.selvo`, App Store Connect app record, API key, the four secrets, then run the TestFlight workflow by hand; run `./scripts/demo.sh` on your Mac; the two open design decisions (telling the three suggestions apart without reading; Listen's server fallback).
