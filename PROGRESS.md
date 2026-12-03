@@ -3265,3 +3265,22 @@ Main started at 50b557d (docs only). No code or workflow changes in this run.
 
 ### Needs Emily
 - Unchanged: Team ID, confirm bundle ID `com.emilykenney.selvo`, App Store Connect app record, API key, the four secrets, then run the TestFlight workflow by hand; run `./scripts/demo.sh` on your Mac; the two open design decisions (telling the three suggestions apart without reading; Listen's server fallback).
+
+## 2026-12-03, build run 1 (07:55 to about 11:00 Central): scheduled iOS 26.2 job red on runner problems only; no code changes
+
+Main started at 5b2f4fd (docs only, green on every push job yesterday). No code or workflow changes in this run. My reading: the xcode-27 runners were unhealthy this morning, not a Selvo bug, because the same commit passed the same scheduled job yesterday (https://github.com/emily-bradley/personalized_communication_companion/actions/runs/46837203718) and nothing changed since.
+
+### Verified, and how
+- CI https://github.com/emily-bradley/personalized_communication_companion/actions/runs/46999005782 green on all five jobs, including `scripts/demo.sh` (Xcode 16 and Xcode 26) on macos-15. Xcode 27 push run https://github.com/emily-bradley/personalized_communication_companion/actions/runs/46999005766 green.
+- Today's scheduled Xcode 27 run https://github.com/emily-bradley/personalized_communication_companion/actions/runs/47107147363: `scripts/demo.sh (Xcode 27)` and "Build and test (Xcode 27, iOS 27 Simulator)" green. "scripts/demo.sh and Listen (Xcode 27, iOS 26.2 Simulator added)" red on four attempts, each for a runner reason:
+  - Attempt 1: "The hosted runner lost communication with the server" during the demo step, no log kept (BlobNotFound). Seen before on Nov 3, Nov 4 and Nov 27.
+  - Attempt 2: demo.sh passed on iOS 26.2 and the Listen UI test passed (`test exit 0`), but that runner's iOS 26.2 Simulator had no on-device recognizer ("Starting recognition, on device: false", then kAFAssistantErrorDomain 216), so the on-device check failed. Same as the Oct 20 note: the runner's speech assets, not Selvo.
+  - Attempt 3: runner lost communication again during the demo step.
+  - Attempt 4: the demo step hit its 50 minute limit, then the job hit 1h35m and was cancelled; every step on that runner was very slow (publishing took 7 minutes), and no log was kept.
+- Job and step conclusions and annotations via `gh api`. No open issues, no unchecked PLAN.md items, `Config/Signing.xcconfig` still reads `DEVELOPMENT_TEAM = [EMILY_TEAM_ID]`. No screens changed, so no screenshots were reviewed again.
+
+### Next
+- Do not rerun today's scheduled run again; the next weekday schedule (Dec 4, 10:17 UTC) will try the iOS 26.2 path on a fresh runner. If that one also fails with a Selvo error (not a runner loss or timeout), fix it first. If runner losses keep coming on most days, consider moving the iOS 26.2 job to once a week. TestFlight upload once Emily adds her Team ID and the secrets.
+
+### Needs Emily
+- Unchanged: Team ID, confirm bundle ID `com.emilykenney.selvo`, App Store Connect app record, API key, the four secrets, then run the TestFlight workflow by hand; run `./scripts/demo.sh` on your Mac; the two open design decisions (telling the three suggestions apart without reading; Listen's server fallback).
