@@ -3355,3 +3355,17 @@ Main started at 766642c (docs only). No code or workflow changes in this run.
 
 ### Needs Emily
 - Unchanged: Team ID, confirm bundle ID `com.emilykenney.selvo`, App Store Connect app record, API key, the four secrets, then run the TestFlight workflow by hand; run `./scripts/demo.sh` on your Mac; the two open design decisions (telling the three suggestions apart without reading; Listen's server fallback).
+
+## 2026-12-04, build run 1 (07:55 to about 08:00 Central): main green on every push job; no changes
+
+Main started at 55ab4e3 (docs only). No code or workflow changes in this run.
+
+### Verified, and how
+- 55ab4e3: CI https://github.com/emily-bradley/personalized_communication_companion/actions/runs/47231788897 green on all five jobs, including `scripts/demo.sh` (Xcode 16 and Xcode 26) on macos-15. Xcode 27 push run https://github.com/emily-bradley/personalized_communication_companion/actions/runs/47231788961 green, including `scripts/demo.sh (Xcode 27)` and the iOS 27 test job (the iOS 26.2 job is skipped on push). Job conclusions via `gh api`.
+- The Dec 4 scheduled Xcode 27 run (cron 10:17 UTC) had not started by 13:56 UTC; GitHub delays scheduled runs, so the next run checks it. Dec 3's scheduled run (47107147363) ended cancelled, as recorded by runs 1 and 2. No open issues, no unchecked PLAN.md items, `Config/Signing.xcconfig` still reads `DEVELOPMENT_TEAM = [EMILY_TEAM_ID]`. No screens changed, so no screenshots were reviewed again.
+
+### Next
+- Check the Dec 4 scheduled Xcode 27 run once it appears. Fix first only if the iOS 26.2 job fails with a Selvo error; for runner losses, timeouts or cancellations, note it and move on. TestFlight upload once Emily adds her Team ID and the secrets.
+
+### Needs Emily
+- Unchanged: Team ID, confirm bundle ID `com.emilykenney.selvo`, App Store Connect app record, API key, the four secrets, then run the TestFlight workflow by hand; run `./scripts/demo.sh` on your Mac; the two open design decisions (telling the three suggestions apart without reading; Listen's server fallback).
