@@ -1,25 +1,25 @@
-Test Suite 'All tests' started at 2026-12-04 18:03:51.917.
-Test Suite 'SelvoTests.xctest' started at 2026-12-04 18:03:51.918.
-Test Suite 'ComponentSizingTests' started at 2026-12-04 18:03:51.918.
-Test Suite 'ComponentSizingTests' passed at 2026-12-04 18:03:52.133.
-	 Executed 8 tests, with 0 failures (0 unexpected) in 0.160 (0.214) seconds
-Test Suite 'LaunchTests' started at 2026-12-04 18:03:52.134.
-Test Suite 'LaunchTests' passed at 2026-12-04 18:03:52.763.
-	 Executed 3 tests, with 0 failures (0 unexpected) in 0.626 (0.629) seconds
-Test Suite 'NavigationTests' started at 2026-12-04 18:03:52.763.
-Test Suite 'NavigationTests' passed at 2026-12-04 18:03:54.861.
-	 Executed 2 tests, with 0 failures (0 unexpected) in 2.096 (2.098) seconds
-Test Suite 'ScreenshotTests' started at 2026-12-04 18:03:54.862.
+Test Suite 'All tests' started at 2026-12-04 20:03:05.909.
+Test Suite 'SelvoTests.xctest' started at 2026-12-04 20:03:05.911.
+Test Suite 'ComponentSizingTests' started at 2026-12-04 20:03:05.912.
+Test Suite 'ComponentSizingTests' passed at 2026-12-04 20:03:06.287.
+	 Executed 8 tests, with 0 failures (0 unexpected) in 0.219 (0.375) seconds
+Test Suite 'LaunchTests' started at 2026-12-04 20:03:06.287.
+Test Suite 'LaunchTests' passed at 2026-12-04 20:03:08.513.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 2.224 (2.226) seconds
+Test Suite 'NavigationTests' started at 2026-12-04 20:03:08.514.
+Test Suite 'NavigationTests' passed at 2026-12-04 20:03:14.482.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.015 (5.968) seconds
+Test Suite 'ScreenshotTests' started at 2026-12-04 20:03:14.483.
 IOSurfaceClientSetSurfaceNotify failed e00002c7
-2026-12-04 18:03:55.858260+0000 Selvo[3741:19567] fopen failed for data file: errno = 2 (No such file or directory)
-2026-12-04 18:03:56.554294+0000 Selvo[3741:19567] fopen failed for data file: errno = 2 (No such file or directory)
-2026-12-04 18:03:56.585560+0000 Selvo[3741:19567] [error] building pipeline path_exterior-jba10la4feba4 took 0.727263 seconds
-Test Suite 'ScreenshotTests' passed at 2026-12-04 18:05:28.157.
-	 Executed 13 tests, with 0 failures (0 unexpected) in 93.285 (93.295) seconds
-Test Suite 'SpeakTests' started at 2026-12-04 18:05:28.157.
-Test Suite 'SpeakTests' passed at 2026-12-04 18:05:47.415.
-	 Executed 2 tests, with 0 failures (0 unexpected) in 19.256 (19.257) seconds
-Test Suite 'SpeechFileProbeTests' started at 2026-12-04 18:05:47.415.
+2026-12-04 20:03:15.957686+0000 Selvo[3540:19020] fopen failed for data file: errno = 2 (No such file or directory)
+2026-12-04 20:03:16.795796+0000 Selvo[3540:19020] fopen failed for data file: errno = 2 (No such file or directory)
+2026-12-04 20:03:16.823646+0000 Selvo[3540:19020] [error] building pipeline path_exterior-jba10la4feba4 took 0.866571 seconds
+Test Suite 'ScreenshotTests' passed at 2026-12-04 20:14:33.779.
+	 Executed 13 tests, with 0 failures (0 unexpected) in 679.285 (679.297) seconds
+Test Suite 'SpeakTests' started at 2026-12-04 20:14:33.781.
+Test Suite 'SpeakTests' passed at 2026-12-04 20:14:55.230.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 21.439 (21.449) seconds
+Test Suite 'SpeechFileProbeTests' started at 2026-12-04 20:14:55.230.
 SPEECHPROBE file from the Mac: frames 37035, sample rate 22050.0
 SPEECHPROBE speech authorization: 0 (3 is authorized)
 SPEECHPROBE dictation reserve en_US: true
@@ -27,49 +27,49 @@ SPEECHPROBE dictation asset status before: installed
 SPEECHPROBE dictation no install needed
 SPEECHPROBE dictation asset status after: installed
 SPEECHPROBE dictation failed: SFSpeechErrorDomain 3 Audio format is not supported
-Test Suite 'SpeechFileProbeTests' passed at 2026-12-04 18:06:11.402.
-	 Executed 1 test, with 0 failures (0 unexpected) in 23.986 (23.987) seconds
-Test Suite 'SpeechProbeTests' started at 2026-12-04 18:06:11.403.
+Test Suite 'SpeechFileProbeTests' passed at 2026-12-04 20:15:21.998.
+	 Executed 1 test, with 0 failures (0 unexpected) in 26.767 (26.768) seconds
+Test Suite 'SpeechProbeTests' started at 2026-12-04 20:15:21.998.
 SPEECHPROBE transcriber available: false
 SPEECHPROBE dictation transcriber locale: en_US
 SPEECHPROBE older recognizer on device: true
 SPEECHPROBE no supported locale for en-US
-Test Suite 'SpeechProbeTests' passed at 2026-12-04 18:06:2026-12-04 18:06:12.721189+0000 Selvo[3741:28478] [EnhanceDialogueProcessor] EnhanceDialogueProcessor.cpp:658   EnhanceDialogueProcessor has no tuning for unrecognized device type
-	 Executed 1 test, with 0 failures (0 unexpected) in 0.087 (0.087) seconds
-Test Suite 'SelvoTests.xctest' passed at 2026-12-04 18:06:12.896.
-	 Executed 30 tests, with 0 failures (0 unexpected) in 139.496 (140.977) seconds
-Test Suite 'All tests' passed at 2026-12-04 18:06:12.896.
-	 Executed 30 tests, with 0 failures (0 unexpected) in 139.496 (140.979) seconds
-Test Suite 'All tests' started at 2026-12-04 18:07:59.963.
-Test Suite 'SelvoUITests.xctest' started at 2026-12-04 18:07:59.966.
-Test Suite 'AccessibilityAuditUITests' started at 2026-12-04 18:07:59.967.
-2026-12-04 18:08:07.100 xcodebuild[1702:8664] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
-2026-12-04 18:08:42.083 xcodebuild[1702:8664] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
-2026-12-04 18:09:03.076 xcodebuild[1702:8664] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
-2026-12-04 18:09:43.817 xcodebuild[1702:8664] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
-2026-12-04 18:10:44.675 xcodebuild[1702:8664] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
-Test Suite 'AccessibilityAuditUITests' passed at 2026-12-04 18:11:35.690.
-	 Executed 5 tests, with 0 failures (0 unexpected) in 215.689 (215.723) seconds
-Test Suite 'CoreFlowUITests' started at 2026-12-04 18:11:35.692.
-2026-12-04 18:11:37.782 xcodebuild[1702:8664] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
-2026-12-04 18:11:48.484 xcodebuild[1702:8664] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
-2026-12-04 18:12:37.005 xcodebuild[1702:8664] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
-2026-12-04 18:12:58.859 xcodebuild[1702:8664] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
-2026-12-04 18:13:46.388 xcodebuild[1702:8664] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
-2026-12-04 18:14:04.548 xcodebuild[1702:8664] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
-2026-12-04 18:14:38.504 xcodebuild[1702:8664] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
-Test Suite 'CoreFlowUITests' passed at 2026-12-04 18:14:54.456.
-	 Executed 5 tests, with 0 failures (0 unexpected) in 198.758 (198.763) seconds
-Test Suite 'DemoWalkUITests' started at 2026-12-04 18:14:54.462.
-2026-12-04 18:14:55.632 xcodebuild[1702:8664] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
-2026-12-04 18:15:27.722 xcodebuild[1702:8664] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
-2026-12-04 18:16:01.259 xcodebuild[1702:8664] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
-2026-12-04 18:16:45.534 xcodebuild[1702:8664] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
-2026-12-04 18:17:21.518 xcodebuild[1702:8664] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
-Test Suite 'DemoWalkUITests' passed at 2026-12-04 18:17:38.123.
-	 Executed 5 tests, with 0 failures (0 unexpected) in 163.652 (163.661) seconds
-Test Suite 'SelvoUITests.xctest' passed at 2026-12-04 18:17:38.124.
-	 Executed 15 tests, with 0 failures (0 unexpected) in 578.098 (578.157) seconds
-Test Suite 'All tests' passed at 2026-12-04 18:17:38.124.
-	 Executed 15 tests, with 0 failures (0 unexpected) in 578.098 (578.161) seconds
+Test Suite 'SpeechProbeTests' passed at 2026-12-04 20:15:22.062.
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.063 (0.064) seconds
+Test Suite 'SelvoTests.xctest' passed at 2026-12-04 20:15:22.062.
+	 Executed 30 tests, with 0 failures (0 unexpected) in 730.013 (736.151) seconds
+Test Suite 'All tests' passed at 2026-12-04 20:15:22.063.
+	 Executed 30 tests, with 0 failures (0 unexpected) in 730.013 (736.154) seconds
+Test Suite 'All tests' started at 2026-12-04 20:18:05.389.
+Test Suite 'SelvoUITests.xctest' started at 2026-12-04 20:18:05.447.
+Test Suite 'AccessibilityAuditUITests' started at 2026-12-04 20:18:05.448.
+2026-12-04 20:18:34.602 xcodebuild[1741:9008] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-04 20:19:13.403 xcodebuild[1741:9008] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-04 20:19:31.610 xcodebuild[1741:9008] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-04 20:20:16.515 xcodebuild[1741:9008] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-04 20:20:42.798 xcodebuild[1741:9008] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+Test Suite 'AccessibilityAuditUITests' passed at 2026-12-04 20:21:16.636.
+	 Executed 5 tests, with 0 failures (0 unexpected) in 191.180 (191.188) seconds
+Test Suite 'CoreFlowUITests' started at 2026-12-04 20:21:16.638.
+2026-12-04 20:21:17.787 xcodebuild[1741:9008] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-04 20:21:29.315 xcodebuild[1741:9008] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-04 20:22:11.815 xcodebuild[1741:9008] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-04 20:22:31.161 xcodebuild[1741:9008] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-04 20:23:19.715 xcodebuild[1741:9008] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-04 20:23:36.221 xcodebuild[1741:9008] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-04 20:24:09.558 xcodebuild[1741:9008] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+Test Suite 'CoreFlowUITests' passed at 2026-12-04 20:24:24.803.
+	 Executed 5 tests, with 0 failures (0 unexpected) in 188.162 (188.165) seconds
+Test Suite 'DemoWalkUITests' started at 2026-12-04 20:24:24.804.
+2026-12-04 20:24:28.930 xcodebuild[1741:9008] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-04 20:25:02.526 xcodebuild[1741:9008] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-04 20:25:37.813 xcodebuild[1741:9008] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-04 20:26:19.608 xcodebuild[1741:9008] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-04 20:27:01.250 xcodebuild[1741:9008] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+Test Suite 'DemoWalkUITests' passed at 2026-12-04 20:27:17.602.
+	 Executed 5 tests, with 0 failures (0 unexpected) in 172.789 (172.798) seconds
+Test Suite 'SelvoUITests.xctest' passed at 2026-12-04 20:27:17.602.
+	 Executed 15 tests, with 0 failures (0 unexpected) in 552.130 (552.155) seconds
+Test Suite 'All tests' passed at 2026-12-04 20:27:17.603.
+	 Executed 15 tests, with 0 failures (0 unexpected) in 552.130 (552.214) seconds
 ** TEST SUCCEEDED **

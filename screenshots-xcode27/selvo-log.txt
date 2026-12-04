@@ -1,9 +1,12 @@
 getpwuid_r did not find a match for uid 501
 Timestamp               Ty Process[PID:TID]
-2026-12-04 18:15:42.015 Df Selvo[18223:e860] [com.emilykenney.selvo:listen] Asking for speech and microphone permission
-2026-12-04 18:15:54.268 Df Selvo[18223:e860] [com.emilykenney.selvo:listen] Starting recognition, on device: true, sample rate 48000.000000
-2026-12-04 18:15:54.469 Df Selvo[18223:e860] [com.emilykenney.selvo:listen] Recognition session ended: kLSRErrorDomain 300
-2026-12-04 18:15:55.044 Df Selvo[18223:e860] [com.emilykenney.selvo:listen] Starting recognition, on device: true, sample rate 48000.000000
-2026-12-04 18:15:56.024 Df Selvo[18223:e860] [com.emilykenney.selvo:listen] Recognition session ended: kLSRErrorDomain 300
-2026-12-04 18:15:56.281 Df Selvo[18223:e860] [com.emilykenney.selvo:listen] Stopped listening
-2026-12-04 18:15:56.836 Df Selvo[18223:e860] [com.emilykenney.selvo:listen] Stopped listening
+2026-12-04 20:25:17.710 Df Selvo[41267:1bf92] [com.emilykenney.selvo:listen] Asking for speech and microphone permission
+2026-12-04 20:25:25.192 Df Selvo[41267:1bf92] [com.emilykenney.selvo:listen] Starting recognition, on device: true, sample rate 48000.000000
+2026-12-04 20:25:25.419 Df Selvo[41267:1bf92] [com.emilykenney.selvo:listen] Recognition session ended: kLSRErrorDomain 300
+2026-12-04 20:25:26.180 Df Selvo[41267:1bf92] [com.emilykenney.selvo:listen] Starting recognition, on device: true, sample rate 48000.000000
+2026-12-04 20:25:26.395 Df Selvo[41267:1bf92] [com.emilykenney.selvo:listen] Recognition session ended: kLSRErrorDomain 300
+2026-12-04 20:25:26.744 Df Selvo[41267:1bf92] [com.emilykenney.selvo:listen] Starting recognition, on device: true, sample rate 48000.000000
+2026-12-04 20:25:26.766 Df Selvo[41267:1bf92] [com.emilykenney.selvo:listen] Recognition session ended: kLSRErrorDomain 300
+2026-12-04 20:25:26.767 E  Selvo[41267:1bf92] [com.emilykenney.selvo:listen] Listening is not available: recognition sessions failed three times in a row as they started
+2026-12-04 20:25:31.534 Df Selvo[41267:1bf92] [com.emilykenney.selvo:listen] Stopped listening
+2026-12-04 20:25:32.047 Df Selvo[41267:1bf92] [com.emilykenney.selvo:listen] Stopped listening
