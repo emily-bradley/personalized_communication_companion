@@ -3509,3 +3509,18 @@ Main started at 1486836 (docs only). No code or workflow changes in this run. Pa
 
 ### Needs Emily
 - Unchanged: Team ID, confirm bundle ID `com.emilykenney.selvo`, App Store Connect app record, API key, the four secrets, then run the TestFlight workflow by hand; run `./scripts/demo.sh` on your Mac; the two open design decisions (telling the three suggestions apart without reading; Listen's server fallback).
+
+## 2026-12-07, build run 6 (17:55 to about 19:05 Central): scheduled Xcode 27 run hit a Simulator launch flake; green on rerun; no changes
+
+Main started at 4a8ac2c (docs only). No code or workflow changes in this run. Past Friday October 23, so per the run rules no new features.
+
+### Verified, and how
+- 4a8ac2c: CI https://github.com/emily-bradley/personalized_communication_companion/actions/runs/47928781375 green, including `scripts/demo.sh` on macos-15. Xcode 27 push run https://github.com/emily-bradley/personalized_communication_companion/actions/runs/47928781276 green. Run conclusions via `gh api`.
+- Today's scheduled Xcode 27 run https://github.com/emily-bradley/personalized_communication_companion/actions/runs/47948027662 attempt 1: `scripts/demo.sh (Xcode 27)` green and `scripts/demo.sh and Listen (Xcode 27, iOS 26.2 Simulator added)` green. `Build and test (Xcode 27, iOS 27 Simulator)` red: all 30 unit tests and the 3 CoreFlow UI tests passed; all five `AccessibilityAuditUITests` failed at launch ("does not have a process ID", "Failed to get background assertion", "Failed to terminate"). `scripts/ci_retry_launch_failures.sh` ran its one rerun as designed, and on that rerun `testHome` lost the app again ("Failed to terminate com.emilykenney.selvo"). Reading taken: runner flake, not Selvo (same code passed this job on five push runs today, and every failure is the Simulator failing to stop or start the app). Reran failed jobs once, as on Dec 1. Attempt 2: all three jobs green. Job conclusions and logs via `gh api`.
+- No open issues, no unchecked PLAN.md items, `Config/Signing.xcconfig` still reads `DEVELOPMENT_TEAM = [EMILY_TEAM_ID]`. No screens changed, so no screenshots were reviewed again.
+
+### Next
+- Watch the next scheduled Xcode 27 run (Dec 8). If launch failures survive the built-in retry again this week, consider an erase of the Simulator before the retry in `scripts/ci_retry_launch_failures.sh`. TestFlight upload once Emily adds her Team ID and the secrets.
+
+### Needs Emily
+- Unchanged: Team ID, confirm bundle ID `com.emilykenney.selvo`, App Store Connect app record, API key, the four secrets, then run the TestFlight workflow by hand; run `./scripts/demo.sh` on your Mac; the two open design decisions (telling the three suggestions apart without reading; Listen's server fallback).
