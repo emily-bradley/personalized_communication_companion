@@ -1,13 +1,12 @@
-    iPhone 16 (31C9B6A2-CA27-4931-9DA3-DD50ACC70E25) (Booted) 
-attempt 1: the test runner or the Simulator's accessibility server failed
+    iPhone 16 (38BABBEA-09A3-429F-ABFA-CD465D4EFCC0) (Booted) 
 test exit 0
-2026-12-04 19:48:51.935 xcodebuild[63116:167579] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
-	 Executed 1 test, with 0 failures (0 unexpected) in 37.795 (37.799) seconds
-	 Executed 1 test, with 0 failures (0 unexpected) in 37.795 (37.800) seconds
-	 Executed 1 test, with 0 failures (0 unexpected) in 37.795 (37.803) seconds
+2026-12-08 00:09:16.649 xcodebuild[12661:47253] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+	 Executed 1 test, with 0 failures (0 unexpected) in 42.505 (42.524) seconds
+	 Executed 1 test, with 0 failures (0 unexpected) in 42.505 (42.531) seconds
+	 Executed 1 test, with 0 failures (0 unexpected) in 42.505 (42.536) seconds
 ** TEST SUCCEEDED **
-2026-12-04 19:49:12.114 Df Selvo[65515:2aba2] [com.emilykenney.selvo:listen] Asking for speech and microphone permission
-2026-12-04 19:49:17.744 Df Selvo[65515:2aba2] [com.emilykenney.selvo:listen] Starting recognition, on device: true, sample rate 48000.000000
-2026-12-04 19:49:23.334 Df Selvo[65515:2aba2] [com.emilykenney.selvo:listen] Stopped listening
-2026-12-04 19:49:23.398 Df Selvo[65515:2aba2] [com.emilykenney.selvo:listen] Recognition session ended: kAFAssistantErrorDomain 1110
-2026-12-04 19:49:23.869 Df Selvo[65515:2aba2] [com.emilykenney.selvo:listen] Stopped listening
+2026-12-08 00:09:39.330 Df Selvo[15300:d644] [com.emilykenney.selvo:listen] Asking for speech and microphone permission
+2026-12-08 00:09:46.366 Df Selvo[15300:d644] [com.emilykenney.selvo:listen] Starting recognition, on device: true, sample rate 48000.000000
+2026-12-08 00:09:51.864 Df Selvo[15300:d644] [com.emilykenney.selvo:listen] Stopped listening
+2026-12-08 00:09:51.975 Df Selvo[15300:d644] [com.emilykenney.selvo:listen] Recognition session ended: kAFAssistantErrorDomain 1110
+2026-12-08 00:09:52.441 Df Selvo[15300:d644] [com.emilykenney.selvo:listen] Stopped listening
