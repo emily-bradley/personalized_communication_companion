@@ -3552,3 +3552,21 @@ Main started at a550021 (docs only). No code or workflow changes in this run. Pa
 
 ### Needs Emily
 - Unchanged: Team ID, confirm bundle ID `com.emilykenney.selvo`, App Store Connect app record, API key, the four secrets, then run the TestFlight workflow by hand; run `./scripts/demo.sh` on your Mac; the two open design decisions (telling the three suggestions apart without reading; Listen's server fallback).
+
+## 2026-12-08, build run 2, continued (to about 11:15 Central): Xcode 27 launch flake survived the retry again; the retry now erases the Simulator
+
+After the docs commit above, the Xcode 27 push run on aa3c70f went red (https://github.com/emily-bradley/personalized_communication_companion/actions/runs/48099606321). CI on aa3c70f was green, including `scripts/demo.sh` on macos-15 (https://github.com/emily-bradley/personalized_communication_companion/actions/runs/48099606408). In `Build and test (Xcode 27, iOS 27 Simulator)`, 14 of 15 UI tests passed; `AccessibilityAuditUITests testSetupTextSizeStep` failed with "Timed out while launching application via Xcode", and failed the same way on the built-in rerun after a plain reboot. Second day in a row a launch failure survived the rerun, on a docs only commit, so reading taken: runner flake, not Selvo; act on the Dec 7 note.
+
+### Changed
+- `scripts/ci_retry_launch_failures.sh`: `xcrun simctl erase` between shutdown and boot, so the one rerun starts on a clean Simulator. `test-without-building` reinstalls the app, and nothing is set on the Simulator before tests, so nothing else depends on its old state. Cost: the post-failure `log show` diagnostic no longer includes the first attempt's Simulator log. Commit 40b350a.
+
+### Verified, and how
+- `bash -n` on the script; no dashes.
+- 40b350a: CI https://github.com/emily-bradley/personalized_communication_companion/actions/runs/48107948516 green, including `scripts/demo.sh` on macos-15. Xcode 27 run https://github.com/emily-bradley/personalized_communication_companion/actions/runs/48107948353 green, and the new path fired: `testHome` and `testHelp` in `AccessibilityAuditUITests` failed at launch ("does not have a process ID"), the rerun on the erased Simulator passed both (2 tests, 0 failures), job green. Logs via `gh api`.
+- The Dec 8 scheduled Xcode 27 run had not appeared at 17:11 UTC. No screens changed, so no screenshots were reviewed again.
+
+### Next
+- Watch whether the erase keeps the Xcode 27 job green. The launch failures now show up on most Xcode 27 runs; if a rerun on an erased Simulator ever fails too, look at splitting `AccessibilityAuditUITests` into its own `xcodebuild` call. TestFlight upload once Emily adds her Team ID and the secrets.
+
+### Needs Emily
+- Unchanged: Team ID, confirm bundle ID `com.emilykenney.selvo`, App Store Connect app record, API key, the four secrets, then run the TestFlight workflow by hand; run `./scripts/demo.sh` on your Mac; the two open design decisions (telling the three suggestions apart without reading; Listen's server fallback).
