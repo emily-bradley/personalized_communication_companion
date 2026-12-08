@@ -23,8 +23,10 @@ while read -r cls test; do
   args+=("-only-testing:SelvoUITests/$cls/$test")
 done < <(printf '%s\n' "$errors" | sed -E 's/.*-\[SelvoUITests\.([A-Za-z0-9_]+) ([A-Za-z0-9_]+)\].*/\1 \2/' | sort -u)
 
-echo "Only launch failures in: ${args[*]}. Running those UI tests once more after a fresh boot."
+echo "Only launch failures in: ${args[*]}. Running those UI tests once more on an erased, freshly booted Simulator."
 xcrun simctl shutdown "$udid" 2>/dev/null
+# Launch failures survived a plain reboot on Dec 7 and Dec 8 (Xcode 27 runner), so start clean.
+xcrun simctl erase "$udid" 2>/dev/null
 xcrun simctl boot "$udid" 2>/dev/null
 xcrun simctl bootstatus "$udid" -b >/dev/null 2>&1
 xcodebuild test-without-building \
