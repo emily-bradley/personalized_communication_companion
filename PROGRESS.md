@@ -3642,3 +3642,18 @@ Main started at 18b5db3 (docs only). No code or workflow changes in this run. Pa
 
 ### Needs Emily
 - Unchanged: Team ID, confirm bundle ID `com.emilykenney.selvo`, App Store Connect app record, API key, the four secrets, then run the TestFlight workflow by hand; run `./scripts/demo.sh` on your Mac; the two open design decisions (telling the three suggestions apart without reading; Listen's server fallback).
+
+## 2026-12-09, build run 2 (09:55 to about 10:00 Central): main green on every push job; no changes
+
+Main started at 8fef22f (docs only). No code or workflow changes in this run. Past Friday October 23, so per the run rules no new features; nothing red and no demo-blocking bugs to fix.
+
+### Verified, and how
+- 8fef22f: CI https://github.com/emily-bradley/personalized_communication_companion/actions/runs/48317853849 green on all five jobs, including `scripts/demo.sh` on Xcode 16 and Xcode 26. Xcode 27 push run https://github.com/emily-bradley/personalized_communication_companion/actions/runs/48317853828 green on attempt 1. Run conclusions and job list via `gh api`.
+- The Dec 9 scheduled Xcode 27 run has not appeared yet; the latest is Dec 8's run 48170769545, green on attempt 1.
+- No open issues, no unchecked PLAN.md items, `Config/Signing.xcconfig` still reads `DEVELOPMENT_TEAM = [EMILY_TEAM_ID]`. No screens changed, so no screenshots were reviewed again.
+
+### Next
+- Check the Dec 9 scheduled Xcode 27 run when it appears. TestFlight upload once Emily adds her Team ID and the secrets.
+
+### Needs Emily
+- Unchanged: Team ID, confirm bundle ID `com.emilykenney.selvo`, App Store Connect app record, API key, the four secrets, then run the TestFlight workflow by hand; run `./scripts/demo.sh` on your Mac; the two open design decisions (telling the three suggestions apart without reading; Listen's server fallback).
