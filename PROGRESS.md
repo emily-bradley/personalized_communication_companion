@@ -3717,3 +3717,18 @@ Main started at d5281c1 (docs only). No code or workflow changes in this run. Pa
 
 ### Needs Emily
 - Unchanged: Team ID, confirm bundle ID `com.emilykenney.selvo`, App Store Connect app record, API key, the four secrets, then run the TestFlight workflow by hand; run `./scripts/demo.sh` on your Mac; the two open design decisions (telling the three suggestions apart without reading; Listen's server fallback).
+
+## 2026-12-10, build run 1 (07:55 to about 08:40 Central): Dec 9 scheduled Xcode 27 run hit a broken iOS 26.2 runtime download; green on rerun; no changes
+
+Main started at 3c6ce8d (docs only). No code or workflow changes in this run. Past Friday October 23, so per the run rules no new features; no demo-blocking bugs.
+
+### Verified, and how
+- 3c6ce8d: CI https://github.com/emily-bradley/personalized_communication_companion/actions/runs/48435080643 green on all five jobs, including `scripts/demo.sh` on Xcode 16 and Xcode 26. Xcode 27 push run https://github.com/emily-bradley/personalized_communication_companion/actions/runs/48435080797 green. Run and job conclusions via `gh api`.
+- Dec 9 scheduled Xcode 27 run https://github.com/emily-bradley/personalized_communication_companion/actions/runs/48443741276 attempt 1: `Build and test (Xcode 27, iOS 27 Simulator)` and `scripts/demo.sh (Xcode 27)` green. `scripts/demo.sh and Listen (Xcode 27, iOS 26.2 Simulator added)` red: `xcodebuild -downloadPlatform` reported the iOS 26.2 runtime (23C52) installed, but booting it failed with "Malformed bundle does not contain an identifier" and "Unable to locate launchd_sim" in the mounted runtime, so demo.sh never reached Selvo and the Listen step then found no iOS 26.2 Simulator. Reading taken: runner flake (the downloaded runtime mounted empty), not Selvo; the same workflow was green on push for this commit. Reran failed jobs once, as on Dec 1 and Dec 7. Attempt 2: all three jobs green. Logs via `gh api`.
+- No open issues, no unchecked PLAN.md items, `Config/Signing.xcconfig` still reads `DEVELOPMENT_TEAM = [EMILY_TEAM_ID]`. No screens changed, so no screenshots were reviewed again.
+
+### Next
+- Check the Dec 10 scheduled Xcode 27 run when it appears. If the iOS 26.2 runtime comes up malformed again, consider having the job retry the download once before booting. TestFlight upload once Emily adds her Team ID and the secrets.
+
+### Needs Emily
+- Unchanged: Team ID, confirm bundle ID `com.emilykenney.selvo`, App Store Connect app record, API key, the four secrets, then run the TestFlight workflow by hand; run `./scripts/demo.sh` on your Mac; the two open design decisions (telling the three suggestions apart without reading; Listen's server fallback).
