@@ -1,12 +1,12 @@
-    iPhone 16 (C113104C-B58E-492D-A556-1E2ABE3EB42B) (Booted) 
+    iPhone 16 (C192A9F7-55F7-4C28-81C9-E0998046BFCF) (Booted) 
 test exit 0
-2026-12-10 14:30:11.452 xcodebuild[40851:112829] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
-	 Executed 1 test, with 0 failures (0 unexpected) in 42.305 (42.309) seconds
-	 Executed 1 test, with 0 failures (0 unexpected) in 42.305 (42.311) seconds
-	 Executed 1 test, with 0 failures (0 unexpected) in 42.305 (42.318) seconds
+2026-12-11 04:06:35.764 xcodebuild[44746:122858] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+	 Executed 1 test, with 0 failures (0 unexpected) in 462.115 (462.122) seconds
+	 Executed 1 test, with 0 failures (0 unexpected) in 462.115 (463.532) seconds
+	 Executed 1 test, with 0 failures (0 unexpected) in 462.115 (463.565) seconds
 ** TEST SUCCEEDED **
-2026-12-10 14:30:33.103 Df Selvo[45493:1e53b] [com.emilykenney.selvo:listen] Asking for speech and microphone permission
-2026-12-10 14:30:38.716 Df Selvo[45493:1e53b] [com.emilykenney.selvo:listen] Starting recognition, on device: true, sample rate 48000.000000
-2026-12-10 14:30:46.789 Df Selvo[45493:1e53b] [com.emilykenney.selvo:listen] Stopped listening
-2026-12-10 14:30:46.873 Df Selvo[45493:1e53b] [com.emilykenney.selvo:listen] Recognition session ended: kAFAssistantErrorDomain 1110
-2026-12-10 14:30:47.314 Df Selvo[45493:1e53b] [com.emilykenney.selvo:listen] Stopped listening
+2026-12-11 04:10:13.749 Df Selvo[66157:2a3d1] [com.emilykenney.selvo:listen] Asking for speech and microphone permission
+2026-12-11 04:11:36.653 Df Selvo[66157:2a3d1] [com.emilykenney.selvo:listen] Starting recognition, on device: true, sample rate 48000.000000
+2026-12-11 04:13:08.249 Df Selvo[66157:2a3d1] [com.emilykenney.selvo:listen] Stopped listening
+2026-12-11 04:13:09.296 Df Selvo[66157:2a3d1] [com.emilykenney.selvo:listen] Recognition session ended: kAFAssistantErrorDomain 1110
+2026-12-11 04:13:09.789 Df Selvo[66157:2a3d1] [com.emilykenney.selvo:listen] Stopped listening
