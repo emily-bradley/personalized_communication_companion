@@ -3897,3 +3897,24 @@ Main started at f352607 (docs only). No code or workflow changes in this run. Pa
 
 ### Needs Emily
 - Unchanged: Team ID, confirm bundle ID `com.emilykenney.selvo`, App Store Connect app record, API key, the four secrets, then run the TestFlight workflow by hand; run `./scripts/demo.sh` on your Mac; the two open design decisions (telling the three suggestions apart without reading; Listen's server fallback).
+
+## 2026-12-14, build run 1 (07:55 to about 09:20 Central): scheduled Xcode 27 run was red on a Simulator flake; re-run green; no code changes
+
+Main started at f00b549 (docs only). Past Friday October 23, so per the run rules no new features. The only red was the Dec 11 scheduled Xcode 27 run, https://github.com/emily-bradley/personalized_communication_companion/actions/runs/48924613391, in its schedule-only job "scripts/demo.sh and Listen (Xcode 27, iOS 26.2 Simulator added)". The other two jobs in that run were green.
+
+### What happened, and the reading I took
+- Attempt 1 (Dec 12 03:21 UTC): "The hosted runner lost communication with the server" during the demo script step. No log survived.
+- Attempt 2 (re-run of the failed job): the iOS 26.2 Simulator stopped answering while installing Selvo ("Device boot failed", "Timed out waiting for remote invocation callback"). After the workflow reset CoreSimulatorService, the Simulator then stayed at "Booting the Simulator" for the full 20 minute cap. The green Dec 11 run hit the same first hang and passed on its second try, on the same runner image (xcode-27-arm64 20261123.0387.2, Xcode 27.2).
+- Attempt 3 (re-run again): green. demo.sh booted, built, installed and launched Selvo on its first try (about 14 minutes) and the Listen test passed (`** TEST SUCCEEDED **`).
+- Reading: an intermittent hosted-runner Simulator hang with the downloaded iOS 26.2 runtime, not a Selvo regression (no code changed since the last green scheduled run). I left the workflow as it is rather than add another speculative retry. If the next scheduled runs hang the same way, the simplest next step is `xcrun simctl erase` on the device between the two attempts.
+
+### Verified, and how
+- Run 48924613391 attempt 3: conclusion success on all three jobs, via `gh api` run, job and log reads.
+- f00b549 push CI https://github.com/emily-bradley/personalized_communication_companion/actions/runs/48901850158 green on all five jobs, including `scripts/demo.sh` on Xcode 16 and Xcode 26; Xcode 27 push run https://github.com/emily-bradley/personalized_communication_companion/actions/runs/48901850170 green.
+- No open issues, no unchecked PLAN.md items, `Config/Signing.xcconfig` still reads `DEVELOPMENT_TEAM = [EMILY_TEAM_ID]`. No screens changed, so no screenshots were reviewed again.
+
+### Next
+- Check the Dec 14 scheduled Xcode 27 run (it fires in the evening Central) for the same iOS 26.2 boot hang. TestFlight upload once Emily adds her Team ID and the secrets.
+
+### Needs Emily
+- Unchanged: Team ID, confirm bundle ID `com.emilykenney.selvo`, App Store Connect app record, API key, the four secrets, then run the TestFlight workflow by hand; run `./scripts/demo.sh` on your Mac; the two open design decisions (telling the three suggestions apart without reading; Listen's server fallback).
