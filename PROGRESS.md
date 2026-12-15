@@ -3993,3 +3993,22 @@ Main started at e50f815 (docs only). No code or workflow changes in this run. Pa
 
 ### Needs Emily
 - Unchanged: Team ID, confirm bundle ID `com.emilykenney.selvo`, App Store Connect app record, API key, the four secrets, then run the TestFlight workflow by hand; run `./scripts/demo.sh` on your Mac; the two open design decisions (telling the three suggestions apart without reading; Listen's server fallback).
+
+## 2026-12-15, build run 1 (07:55 to about 08:30 Central): Dec 15 scheduled Xcode 27 run red on attempt 1, green on re-run; no code changes
+
+Main started at c97eeba (docs only). Past Friday October 23, so per the run rules no new features.
+
+### What was red
+- The Dec 15 scheduled Xcode 27 run https://github.com/emily-bradley/personalized_communication_companion/actions/runs/49489856986 failed in its schedule-only job "scripts/demo.sh and Listen (Xcode 27, iOS 26.2 Simulator added)". The other two jobs were green.
+- Cause: GitHub's annotation "The hosted runner lost communication with the server", about 48 minutes into the demo step. The job log was never stored (404), so there is no Selvo output to read. This is a different symptom from the Dec 11 boot hang, and no code changed since the last green scheduled run.
+
+### Verified, and how
+- Re-ran the failed job through `gh api .../rerun-failed-jobs`. Attempt 2 green on all three jobs. In the iOS 26.2 job, `scripts/demo.sh` printed "Using the iOS 26.2 Simulator" and "Selvo is running in the Simulator" on its first in-script attempt, and the Listen step passed. Job conclusions and log lines via `gh api`.
+- Reading: a lost hosted runner, not a Selvo regression. I left the workflow as it is.
+- No open issues, no unchecked PLAN.md items, `Config/Signing.xcconfig` still reads `DEVELOPMENT_TEAM = [EMILY_TEAM_ID]`. No screens changed, so no screenshots were reviewed again.
+
+### Next
+- Keep an eye on the scheduled Xcode 27 runs. If a lost runner repeats, consider lowering the step's 50 minute cap so a stuck run fails faster. TestFlight upload once Emily adds her Team ID and the secrets.
+
+### Needs Emily
+- Unchanged: Team ID, confirm bundle ID `com.emilykenney.selvo`, App Store Connect app record, API key, the four secrets, then run the TestFlight workflow by hand; run `./scripts/demo.sh` on your Mac; the two open design decisions (telling the three suggestions apart without reading; Listen's server fallback).
