@@ -4082,3 +4082,18 @@ Main started at 255aab9 (docs only). No code or workflow changes in this run. Pa
 
 ### Needs Emily
 - Unchanged: Team ID, confirm bundle ID `com.emilykenney.selvo`, App Store Connect app record, API key, the four secrets, then run the TestFlight workflow by hand; run `./scripts/demo.sh` on your Mac; the two open design decisions (telling the three suggestions apart without reading; Listen's server fallback).
+
+## 2026-12-16, build run 1 (07:55 to about 08:30 Central): scheduled Xcode 27 run green on re-run; no code changes
+
+Main started at 2349bd4 (docs only). Past Friday October 23, so per the run rules no new features; no demo-blocking bugs.
+
+### Verified, and how
+- 2349bd4 push runs: CI https://github.com/emily-bradley/personalized_communication_companion/actions/runs/49678518177 green, including `scripts/demo.sh` on Xcode 16 and Xcode 26; Xcode 27 push run https://github.com/emily-bradley/personalized_communication_companion/actions/runs/49678518676 green.
+- Today's scheduled Xcode 27 run https://github.com/emily-bradley/personalized_communication_companion/actions/runs/49720665182 attempt 1: both `scripts/demo.sh` jobs green (iOS 27 and iOS 26.2 with Listen). `Build and test (Xcode 27, iOS 27 Simulator)` red: all 30 unit tests and CoreFlow passed; the first UI pass lost the app at launch ("does not have a process ID", "Failed to get background assertion"), `scripts/ci_retry_launch_failures.sh` ran its one rerun, and in that rerun `AccessibilityAuditUITests.testSettings` hit "Timed out while evaluating UI query" after 310 seconds. Reading taken: slow runner, not Selvo (same commit green on push hours earlier; every failure is the Simulator starting or querying the app). Reran failed jobs once through `rerun-failed-jobs`, as on Dec 1 and Dec 15. Attempt 2 green: 30 unit tests, all 15 UI tests, `** TEST SUCCEEDED **`, no retry needed. Logs via `gh api`.
+- No open issues, no unchecked PLAN.md items, `Config/Signing.xcconfig` still reads `DEVELOPMENT_TEAM = [EMILY_TEAM_ID]`. No screens changed, so no screenshots were reviewed again.
+
+### Next
+- Keep an eye on the scheduled Xcode 27 runs. If the UI query timeout repeats, consider adding "Timed out while evaluating UI query" to the retry script's list. TestFlight upload once Emily adds her Team ID and the secrets.
+
+### Needs Emily
+- Unchanged: Team ID, confirm bundle ID `com.emilykenney.selvo`, App Store Connect app record, API key, the four secrets, then run the TestFlight workflow by hand; run `./scripts/demo.sh` on your Mac; the two open design decisions (telling the three suggestions apart without reading; Listen's server fallback).
