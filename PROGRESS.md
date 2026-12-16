@@ -4125,3 +4125,18 @@ Main started at f964eef (docs only). No code or workflow changes in this run. Pa
 
 ### Needs Emily
 - Unchanged: Team ID, confirm bundle ID `com.emilykenney.selvo`, App Store Connect app record, API key, the four secrets, then run the TestFlight workflow by hand; run `./scripts/demo.sh` on your Mac; the two open design decisions (telling the three suggestions apart without reading; Listen's server fallback).
+
+## 2026-12-16, build run 4 (13:55 to about 14:55 Central): main green on every push job; scheduled Xcode 27 run red on the runner's speech assets only
+
+Main started at 4aff1aa (docs only). No code or workflow changes in this run. Past Friday October 23, so per the run rules no new features; no demo-blocking bugs.
+
+### Verified, and how
+- 4aff1aa push runs: CI https://github.com/emily-bradley/personalized_communication_companion/actions/runs/49865333052 green, including `scripts/demo.sh` on Xcode 16 and Xcode 26; Xcode 27 push run https://github.com/emily-bradley/personalized_communication_companion/actions/runs/49865333125 green.
+- Watched today's afternoon scheduled Xcode 27 run https://github.com/emily-bradley/personalized_communication_companion/actions/runs/49890274220 to its end. `scripts/demo.sh (Xcode 27)` green; `Build and test (Xcode 27, iOS 27 Simulator)` green. `scripts/demo.sh and Listen (iOS 26.2)`: demo.sh passed and the Listen UI test passed (`test exit 0`, `** TEST SUCCEEDED **`), but that runner's iOS 26.2 Simulator had no on-device recognizer ("Starting recognition, on device: false", then kAFAssistantErrorDomain 216), so the on-device check failed the step. Reading taken: the runner's speech assets, not Selvo, as on Oct 20 and Dec 3; the standing note says to record it and move on, so no re-run. Logs via `gh api`.
+- No open issues, no unchecked PLAN.md items, `Config/Signing.xcconfig` still reads `DEVELOPMENT_TEAM = [EMILY_TEAM_ID]`. No screens changed, so no screenshots were reviewed again.
+
+### Next
+- Keep an eye on the scheduled Xcode 27 runs. Fix first only for a Selvo error; for runner losses, timeouts or "on device: false", note it and move on. TestFlight upload once Emily adds her Team ID and the secrets.
+
+### Needs Emily
+- Unchanged: Team ID, confirm bundle ID `com.emilykenney.selvo`, App Store Connect app record, API key, the four secrets, then run the TestFlight workflow by hand; run `./scripts/demo.sh` on your Mac; the two open design decisions (telling the three suggestions apart without reading; Listen's server fallback).
