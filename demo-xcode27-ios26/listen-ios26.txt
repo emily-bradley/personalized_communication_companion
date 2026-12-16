@@ -1,12 +1,12 @@
-    iPhone 16 (8661060B-8919-408A-9AB1-771767313BE4) (Booted) 
+    iPhone 16 (3327FE1E-D071-4DA9-8D48-5E6D4337CECB) (Booted) 
 test exit 0
-2026-12-16 05:21:02.411 xcodebuild[43005:118685] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
-	 Executed 1 test, with 0 failures (0 unexpected) in 31.704 (31.706) seconds
-	 Executed 1 test, with 0 failures (0 unexpected) in 31.704 (31.707) seconds
-	 Executed 1 test, with 0 failures (0 unexpected) in 31.704 (31.709) seconds
+2026-12-16 20:40:45.435 xcodebuild[38674:111567] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+	 Executed 1 test, with 0 failures (0 unexpected) in 247.663 (247.675) seconds
+	 Executed 1 test, with 0 failures (0 unexpected) in 247.663 (247.684) seconds
+	 Executed 1 test, with 0 failures (0 unexpected) in 247.663 (247.699) seconds
 ** TEST SUCCEEDED **
-2026-12-16 05:21:13.528 Df Selvo[48801:2064a] [com.emilykenney.selvo:listen] Asking for speech and microphone permission
-2026-12-16 05:21:18.940 Df Selvo[48801:2064a] [com.emilykenney.selvo:listen] Starting recognition, on device: true, sample rate 48000.000000
-2026-12-16 05:21:25.791 Df Selvo[48801:2064a] [com.emilykenney.selvo:listen] Stopped listening
-2026-12-16 05:21:25.904 Df Selvo[48801:2064a] [com.emilykenney.selvo:listen] Recognition session ended: kAFAssistantErrorDomain 1110
-2026-12-16 05:21:26.404 Df Selvo[48801:2064a] [com.emilykenney.selvo:listen] Stopped listening
+2026-12-16 20:43:54.539 Df Selvo[57473:25fda] [com.emilykenney.selvo:listen] Asking for speech and microphone permission
+2026-12-16 20:44:07.002 Df Selvo[57473:25fda] [com.emilykenney.selvo:listen] Starting recognition, on device: false, sample rate 48000.000000
+2026-12-16 20:44:22.331 Df Selvo[57473:25fda] [com.emilykenney.selvo:listen] Stopped listening
+2026-12-16 20:44:22.728 Df Selvo[57473:25fda] [com.emilykenney.selvo:listen] Recognition session ended: kAFAssistantErrorDomain 216
+2026-12-16 20:44:23.198 Df Selvo[57473:25fda] [com.emilykenney.selvo:listen] Stopped listening
