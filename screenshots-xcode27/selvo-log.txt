@@ -1,12 +1,12 @@
 getpwuid_r did not find a match for uid 501
 Timestamp               Ty Process[PID:TID]
-2026-12-17 18:59:54.581 Df Selvo[30973:15f6c] [com.emilykenney.selvo:listen] Asking for speech and microphone permission
-2026-12-17 19:00:01.676 Df Selvo[30973:15f6c] [com.emilykenney.selvo:listen] Starting recognition, on device: true, sample rate 48000.000000
-2026-12-17 19:00:01.957 Df Selvo[30973:15f6c] [com.emilykenney.selvo:listen] Recognition session ended: kLSRErrorDomain 300
-2026-12-17 19:00:02.473 Df Selvo[30973:15f6c] [com.emilykenney.selvo:listen] Starting recognition, on device: true, sample rate 48000.000000
-2026-12-17 19:00:02.575 Df Selvo[30973:15f6c] [com.emilykenney.selvo:listen] Recognition session ended: kLSRErrorDomain 300
-2026-12-17 19:00:02.926 Df Selvo[30973:15f6c] [com.emilykenney.selvo:listen] Starting recognition, on device: true, sample rate 48000.000000
-2026-12-17 19:00:02.952 Df Selvo[30973:15f6c] [com.emilykenney.selvo:listen] Recognition session ended: kLSRErrorDomain 300
-2026-12-17 19:00:02.953 E  Selvo[30973:15f6c] [com.emilykenney.selvo:listen] Listening is not available: recognition sessions failed three times in a row as they started
-2026-12-17 19:00:07.384 Df Selvo[30973:15f6c] [com.emilykenney.selvo:listen] Stopped listening
-2026-12-17 19:00:07.914 Df Selvo[30973:15f6c] [com.emilykenney.selvo:listen] Stopped listening
+2026-12-17 20:15:58.575 Df Selvo[22834:105a2] [com.emilykenney.selvo:listen] Asking for speech and microphone permission
+2026-12-17 20:16:06.462 Df Selvo[22834:105a2] [com.emilykenney.selvo:listen] Starting recognition, on device: true, sample rate 48000.000000
+2026-12-17 20:16:06.694 Df Selvo[22834:105a2] [com.emilykenney.selvo:listen] Recognition session ended: kLSRErrorDomain 300
+2026-12-17 20:16:08.383 Df Selvo[22834:105a2] [com.emilykenney.selvo:listen] Starting recognition, on device: true, sample rate 48000.000000
+2026-12-17 20:16:08.556 Df Selvo[22834:105a2] [com.emilykenney.selvo:listen] Recognition session ended: kLSRErrorDomain 300
+2026-12-17 20:16:09.049 Df Selvo[22834:105a2] [com.emilykenney.selvo:listen] Starting recognition, on device: true, sample rate 48000.000000
+2026-12-17 20:16:09.066 Df Selvo[22834:105a2] [com.emilykenney.selvo:listen] Recognition session ended: kLSRErrorDomain 300
+2026-12-17 20:16:09.066 E  Selvo[22834:105a2] [com.emilykenney.selvo:listen] Listening is not available: recognition sessions failed three times in a row as they started
+2026-12-17 20:16:13.451 Df Selvo[22834:105a2] [com.emilykenney.selvo:listen] Stopped listening
+2026-12-17 20:16:13.978 Df Selvo[22834:105a2] [com.emilykenney.selvo:listen] Stopped listening
