@@ -4200,3 +4200,21 @@ Main started at ee71ed4 (docs only). No code or workflow changes in this run. Pa
 
 ### Needs Emily
 - Unchanged: Team ID, confirm bundle ID `com.emilykenney.selvo`, App Store Connect app record, API key, the four secrets, then run the TestFlight workflow by hand; run `./scripts/demo.sh` on your Mac; the two open design decisions (telling the three suggestions apart without reading; Listen's server fallback).
+
+## 2026-12-17, build run 3 (11:55 to about 13:35 Central): main green on every push job; scheduled iOS 26.2 job red on the runner; no code changes
+
+Main started at b0dbdba (docs only). No code or workflow changes in this run. Past Friday October 23, so per the run rules no new features; nothing red on push and no demo-blocking bugs to fix.
+
+### Verified, and how
+- b0dbdba: CI https://github.com/emily-bradley/personalized_communication_companion/actions/runs/50094649812 green, including `scripts/demo.sh` on Xcode 16 and Xcode 26. Xcode 27 push run https://github.com/emily-bradley/personalized_communication_companion/actions/runs/50094649898 green. Conclusions via `gh api`.
+- Today's scheduled Xcode 27 run https://github.com/emily-bradley/personalized_communication_companion/actions/runs/50101875528: `scripts/demo.sh (Xcode 27)` and `Build and test (Xcode 27, iOS 27 Simulator)` green. `scripts/demo.sh and Listen (Xcode 27, iOS 26.2 Simulator added)` red on both attempts, for runner reasons:
+  - Attempt 1: two iOS 26.2 runtimes ended up installed (23C52 and 23C54), boot took about 7 minutes, then `simctl launch` failed five times with "CoreSimulatorService: Connection interrupted", so demo.sh stopped with its own message. The Listen UI test then passed (`test exit 0`) but the runner had no on-device recognizer (kAFAssistantErrorDomain 216), as recorded Dec 16 run 4.
+  - Attempt 2 (reran failed jobs once, as on Dec 1, 7 and 9): demo.sh passed on iOS 26.2 ("Selvo is running in the Simulator"). The Listen UI test runner crashed before connecting ("Test crashed with signal term before establishing connection", test exit 65), with the same "Malformed bundle does not contain an identifier" runtime warning seen Dec 9.
+  - Reading taken: runner Simulator runtime trouble, not Selvo. The same commit is green on push everywhere, and demo.sh itself passed on iOS 26.2 in attempt 2. No further re-run. Logs via `gh api`.
+- No open issues, no unchecked PLAN.md items, `Config/Signing.xcconfig` still reads `DEVELOPMENT_TEAM = [EMILY_TEAM_ID]`. No screens changed, so no screenshots were reviewed again.
+
+### Next
+- Watch the next scheduled Xcode 27 run. If the iOS 26.2 job keeps failing on runner runtime trouble, consider making that one job non-blocking or retrying the runtime download, since it only covers an older Simulator. TestFlight upload once Emily adds her Team ID and the secrets.
+
+### Needs Emily
+- Unchanged: Team ID, confirm bundle ID `com.emilykenney.selvo`, App Store Connect app record, API key, the four secrets, then run the TestFlight workflow by hand; run `./scripts/demo.sh` on your Mac; the two open design decisions (telling the three suggestions apart without reading; Listen's server fallback).
