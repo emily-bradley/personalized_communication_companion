@@ -4288,3 +4288,18 @@ Main started at 2537cd2 (docs only). No app, test or workflow changes in this ru
 ### Result of Dec 18 run 1 (08:20 Central)
 - 025ed15: CI https://github.com/emily-bradley/personalized_communication_companion/actions/runs/50309869933 green on all five jobs, including `scripts/demo.sh` on Xcode 16 and Xcode 26. Xcode 27 push run https://github.com/emily-bradley/personalized_communication_companion/actions/runs/50309869844 green, including `scripts/demo.sh` (iOS 26.2 job skipped on push).
 - Sent Emily a notification about the Listen decision, the TestFlight items and pausing this task. Do not send it again unless something changes.
+
+## 2026-12-18, build run 2 (09:55 to about 10:00 Central): main green on every push job; no changes
+
+Main started at 153b54e (docs only). No code or workflow changes in this run. Past Friday October 23, so per the run rules no new features; nothing red on push.
+
+### Verified, and how
+- 153b54e: CI https://github.com/emily-bradley/personalized_communication_companion/actions/runs/50314109572 green on all five jobs, including `scripts/demo.sh` on Xcode 16 and Xcode 26. Xcode 27 push run https://github.com/emily-bradley/personalized_communication_companion/actions/runs/50314108437 green, including `scripts/demo.sh` on Xcode 27 (the iOS 26.2 job runs on schedule only and was skipped). Job conclusions via `gh api`.
+- Today's scheduled Xcode 27 run had not started when this was written. The last two (49890274220 and 50101875528) are red on the iOS 26.2 job; this run did not read those logs again.
+- No open issues, no unchecked PLAN.md items, Team ID still the placeholder. No screens changed, so no screenshots were reviewed.
+
+### Next
+- Read today's scheduled Xcode 27 run once it finishes. A third red in a row on the iOS 26.2 job needs a fresh look at that job.
+
+### Needs Emily
+- Unchanged from Dec 18 run 1 (the Listen decision, the TestFlight items, running `./scripts/demo.sh` on your Mac, telling the three suggestions apart without reading, and pausing this task). No notification sent, since nothing changed.
