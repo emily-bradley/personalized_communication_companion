@@ -4264,3 +4264,23 @@ Main started at 208a4f6 (docs only). No code or workflow changes in this run. Pa
 ### Needs Emily
 - Unchanged: Team ID, confirm bundle ID `com.emilykenney.selvo`, App Store Connect app record, API key, the four secrets, then run the TestFlight workflow by hand; run `./scripts/demo.sh` on your Mac; the two open design decisions (telling the three suggestions apart without reading; Listen's server fallback).
 - New: the plan is finished, so this scheduled task has little left to do every two hours. Consider pausing it, or running it once a week, until the TestFlight items above are ready.
+
+## 2026-12-18, build run 1 (07:55 Central start): DEMO.md corrected on where Listen audio goes; main green on every push job
+
+Main started at 2537cd2 (docs only). No app, test or workflow changes in this run. Past Friday October 23, so per the run rules no new features; nothing red on push.
+
+### Changed
+- `docs/DEMO.md` step 5 said Listen on the iOS 26.2 Simulator "stays on the Mac". That is not always true: when the Simulator has no on-device recognizer, Selvo uses Apple's speech recognition service. The step now says so. The microphone and speech purpose strings and `docs/APP-STORE-READINESS.md` were already accurate.
+
+### Verified, and how
+- 2537cd2: CI https://github.com/emily-bradley/personalized_communication_companion/actions/runs/50187667325 green on all five jobs, including `scripts/demo.sh` on Xcode 16 and Xcode 26. Xcode 27 push run https://github.com/emily-bradley/personalized_communication_companion/actions/runs/50187667305 green, including `scripts/demo.sh` (the iOS 26.2 job is skipped on push). Job conclusions via `gh api`.
+- Read the logs of the last two red scheduled runs again (49890274220, and both attempts of 50101875528). The Listen check failed with "on device: false" in the first run and in attempt 1 of the second; the Listen UI test passed both times. Attempt 2 of the second lost its test runner before any test ran. The earlier readings hold. The passing scheduled run 49720665182 logged "on device: true" with the same iOS 26.2 build (23C52), so it varies by runner; why is not known.
+- No scheduled run had started today when this was written. No open issues, no unchecked PLAN.md items, the TestFlight workflow has never run, Team ID still the placeholder. No screens changed, so no screenshots were reviewed.
+
+### Next
+- Check CI for this commit, then today's scheduled Xcode 27 run.
+
+### Needs Emily
+- Decide: with no on-device recognizer, should Listen send audio to Apple (today) or say "Listening is not available"? It fell back on CI runners on Dec 16 and Dec 17, so it could happen on a real Mac too.
+- Unchanged: Team ID, confirm bundle ID `com.emilykenney.selvo`, App Store Connect app record, API key, the four secrets, then run the TestFlight workflow by hand; run `./scripts/demo.sh` on your Mac; decide how a person who cannot read tells the three suggestions apart.
+- The plan is finished. Consider pausing this scheduled task, or running it once a week, until the items above are ready.
