@@ -18,6 +18,8 @@ Live URL: https://selvo-website.pages.dev (Cloudflare Pages check on 750624a: su
 
 **Verified and how:** Website CI on 750624a green: https://github.com/emily-bradley/personalized_communication_companion/actions/runs/50356083142 (read through `gh api`). No screenshots reviewed again since nothing changed.
 
+**Deploy failure:** the docs-only commit 0827a60 passed Website CI, but its Cloudflare Pages build failed. The log is only in Emily's Cloudflare dashboard. The same commit installs and builds cleanly locally (9 pages), so no code cause was found. A failed build does not replace the last good deploy (750624a). The commit adding this note triggers a new build; check its Cloudflare Pages result first next run.
+
 **Next:** nothing planned. Emily can pause this scheduled task.
 
 ## 2026-12-18, about noon Central (post-demo check)
