@@ -1,7 +1,12 @@
-    iPhone 16 (0F716962-5F00-4F24-8F3D-E2948F4B1661) (Booted) 
+    iPhone 16 (572CD381-82B3-4A8D-B6CD-2DF4C76FC974) (Booted) 
 test exit 0
-2026-12-18 16:37:44.678 xcodebuild[14888:48536] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
-	 Executed 1 test, with 0 failures (0 unexpected) in 73.587 (73.589) seconds
-	 Executed 1 test, with 0 failures (0 unexpected) in 73.587 (73.590) seconds
-	 Executed 1 test, with 0 failures (0 unexpected) in 73.587 (73.594) seconds
+2026-12-18 17:57:19.526 xcodebuild[14492:47755] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+	 Executed 1 test, with 0 failures (0 unexpected) in 40.590 (40.595) seconds
+	 Executed 1 test, with 0 failures (0 unexpected) in 40.590 (40.604) seconds
+	 Executed 1 test, with 0 failures (0 unexpected) in 40.590 (40.605) seconds
 ** TEST SUCCEEDED **
+2026-12-18 17:57:39.123 Df Selvo[19286:e84b] [com.emilykenney.selvo:listen] Asking for speech and microphone permission
+2026-12-18 17:57:45.884 Df Selvo[19286:e84b] [com.emilykenney.selvo:listen] Starting recognition, on device: true, sample rate 48000.000000
+2026-12-18 17:57:53.715 Df Selvo[19286:e84b] [com.emilykenney.selvo:listen] Stopped listening
+2026-12-18 17:57:53.811 Df Selvo[19286:e84b] [com.emilykenney.selvo:listen] Recognition session ended: kAFAssistantErrorDomain 1110
+2026-12-18 17:57:54.305 Df Selvo[19286:e84b] [com.emilykenney.selvo:listen] Stopped listening
