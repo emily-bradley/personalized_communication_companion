@@ -168,11 +168,14 @@ jobs:
               -exec cp {} "$OUT/failure/" \;
             echo "failure screenshots: $(ls "$OUT/failure" | wc -l)" >> "$OUT/listen-ios26.txt"
           fi
-          xcrun simctl boot "$UDID" 2>/dev/null
-          xcrun simctl bootstatus "$UDID" >/dev/null 2>&1
+          # Dec 18: the test passed, then one of these simctl calls hung until the step limit.
+          # macOS has no timeout command, so perl's alarm ends a call that takes too long.
+          limit() { perl -e 'alarm shift; exec @ARGV' "$@"; }
+          limit 120 xcrun simctl boot "$UDID" 2>/dev/null
+          limit 120 xcrun simctl bootstatus "$UDID" >/dev/null 2>&1
           # Oct 26: one query came back with no Selvo lines at all, so ask up to three times.
           for try in 1 2 3; do
-            xcrun simctl spawn "$UDID" log show --last 2h --style compact \
+            limit 180 xcrun simctl spawn "$UDID" log show --last 2h --style compact \
               --predicate 'subsystem == "com.emilykenney.selvo"' > build/selvo-log.txt 2>&1
             grep -q "com.emilykenney.selvo:listen" build/selvo-log.txt && break
             echo "log query $try found no listen lines" >> "$OUT/listen-ios26.txt"
