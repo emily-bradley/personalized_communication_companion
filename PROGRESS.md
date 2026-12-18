@@ -4284,3 +4284,7 @@ Main started at 2537cd2 (docs only). No app, test or workflow changes in this ru
 - Decide: with no on-device recognizer, should Listen send audio to Apple (today) or say "Listening is not available"? It fell back on CI runners on Dec 16 and Dec 17, so it could happen on a real Mac too.
 - Unchanged: Team ID, confirm bundle ID `com.emilykenney.selvo`, App Store Connect app record, API key, the four secrets, then run the TestFlight workflow by hand; run `./scripts/demo.sh` on your Mac; decide how a person who cannot read tells the three suggestions apart.
 - The plan is finished. Consider pausing this scheduled task, or running it once a week, until the items above are ready.
+
+### Result of Dec 18 run 1 (08:20 Central)
+- 025ed15: CI https://github.com/emily-bradley/personalized_communication_companion/actions/runs/50309869933 green on all five jobs, including `scripts/demo.sh` on Xcode 16 and Xcode 26. Xcode 27 push run https://github.com/emily-bradley/personalized_communication_companion/actions/runs/50309869844 green, including `scripts/demo.sh` (iOS 26.2 job skipped on push).
+- Sent Emily a notification about the Listen decision, the TestFlight items and pausing this task. Do not send it again unless something changes.
