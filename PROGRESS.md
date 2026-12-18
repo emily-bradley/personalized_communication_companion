@@ -4310,3 +4310,18 @@ Main started at 153b54e (docs only). No code or workflow changes in this run. Pa
 - 0c223b2: CI https://github.com/emily-bradley/personalized_communication_companion/actions/runs/50346021916 and the Xcode 27 push run https://github.com/emily-bradley/personalized_communication_companion/actions/runs/50346021996 green, with `scripts/demo.sh` passing on Xcode 16, 26 and 27. I ran the Xcode 27 workflow by hand (reading taken: the iOS 26.2 job does not run on push) and it is green: https://github.com/emily-bradley/personalized_communication_companion/actions/runs/50346142175, with "on device: true" and `test exit 0`.
 - Not proven: nothing hung in that run, so the limit was only tested locally on a stand-in command. The limit also does not help when a runner has no on-device recognizer ("on device: false", Dec 16 and 17).
 - Next: read the next scheduled run. Needs Emily: unchanged.
+
+## 2026-12-18, build run 3 (11:55 to about 12:10 Central): main green, including the iOS 26.2 job; no changes
+
+Main started at 0c223b2; run 2 pushed its own result (d95466b) while this run was working. No code or workflow changes in this run. Past Friday October 23, so no new features; nothing red to fix.
+
+### Verified, and how
+- Read the logs of runs 50335454512 (red) and 50346142175 (green) separately from run 2 and agree with its notes: the Listen test passed before the hang, the runner ended a leftover `simctl` process afterwards, and in the green run the whole Listen step took about 3 minutes with "on device: true". The new limit was not needed there, so it is still unproven on a real hang.
+- `scripts/demo.sh` passed on Xcode 16, 26 and 27 for 0c223b2 (run links in run 2's result above). Job conclusions via `gh api`.
+- No open issues, no unchecked PLAN.md items, the TestFlight workflow has never run, Team ID still the placeholder. No screens changed, so no screenshots were reviewed.
+
+### Next
+- Read Monday's scheduled Xcode 27 run.
+
+### Needs Emily
+- Unchanged from Dec 18 run 1. No notification sent, since nothing new needs her.
