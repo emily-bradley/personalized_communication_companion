@@ -4303,3 +4303,10 @@ Main started at 153b54e (docs only). No code or workflow changes in this run. Pa
 
 ### Needs Emily
 - Unchanged from Dec 18 run 1 (the Listen decision, the TestFlight items, running `./scripts/demo.sh` on your Mac, telling the three suggestions apart without reading, and pausing this task). No notification sent, since nothing changed.
+
+### Result of Dec 18 run 2 (12:00 Central)
+- Today's scheduled Xcode 27 run https://github.com/emily-bradley/personalized_communication_companion/actions/runs/50335454512: iOS 27 jobs green, iOS 26.2 job red, a third time in a row but for a new reason. demo.sh and the Listen UI test passed (`test exit 0`), then a `simctl` call after the test hung until the 30 minute step limit. Which of the three calls hung is not known.
+- Changed (0c223b2): those three `simctl` calls in `demo-xcode27.yml` now end after 2 to 3 minutes, so a hang falls through to the existing log query retry. No app code changed.
+- 0c223b2: CI https://github.com/emily-bradley/personalized_communication_companion/actions/runs/50346021916 and the Xcode 27 push run https://github.com/emily-bradley/personalized_communication_companion/actions/runs/50346021996 green, with `scripts/demo.sh` passing on Xcode 16, 26 and 27. I ran the Xcode 27 workflow by hand (reading taken: the iOS 26.2 job does not run on push) and it is green: https://github.com/emily-bradley/personalized_communication_companion/actions/runs/50346142175, with "on device: true" and `test exit 0`.
+- Not proven: nothing hung in that run, so the limit was only tested locally on a stand-in command. The limit also does not help when a runner has no on-device recognizer ("on device: false", Dec 16 and 17).
+- Next: read the next scheduled run. Needs Emily: unchanged.
