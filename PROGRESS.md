@@ -4416,3 +4416,19 @@ Main started at 9ad39c5 (docs only). No code or workflow changes in this run. Pa
 
 ### Needs Emily
 - Unchanged from Dec 18 run 1. No notification sent, since nothing new needs her.
+
+## 2026-12-21, build run 4 (13:55 to about 14:15 Central): the scheduled Xcode 27 run is green, including iOS 26.2; no changes
+
+Main started at d156924 (docs only). No code or workflow changes in this run. Past Friday October 23, so no new features; nothing red to fix.
+
+### Verified, and how
+- Today's scheduled Xcode 27 run https://github.com/emily-bradley/personalized_communication_companion/actions/runs/50884486431 is green on all three jobs, after three red scheduled runs in a row (Dec 16, 17 and 18). It started at 13:48 Central, hours after its 04:17 slot.
+- Its iOS 26.2 log shows `test exit 0`, "on device: true", and the results printed 18 seconds after Listen started, so no `simctl` call hung and the Dec 18 limit (0c223b2) was not needed. That limit is still unproven on a real hang. The Dec 16 and 17 cause ("on device: false") varies by runner and can come back.
+- d156924: CI https://github.com/emily-bradley/personalized_communication_companion/actions/runs/50863369499 green on all five jobs, including `scripts/demo.sh` on Xcode 16 and Xcode 26. Xcode 27 push run https://github.com/emily-bradley/personalized_communication_companion/actions/runs/50863369617 green, including `scripts/demo.sh` on Xcode 27 (the iOS 26.2 job is skipped on push). Job conclusions via `gh api`.
+- No open issues, no unchecked PLAN.md items, the TestFlight workflow has never run, Team ID still the placeholder. No screens changed, so no screenshots were reviewed.
+
+### Next
+- Check CI for this commit, then read the next scheduled Xcode 27 run.
+
+### Needs Emily
+- Unchanged from Dec 18 run 1. No notification sent, since nothing new needs her.
