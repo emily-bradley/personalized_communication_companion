@@ -4465,3 +4465,19 @@ Main started at a0b8358 (docs only). No code or workflow changes in this run. Pa
 
 ### Needs Emily
 - Unchanged from Dec 18 run 1. No notification sent, since nothing new needs her.
+
+## 2026-12-22, build run 1 (07:55 Central start): main green on every push job; no changes
+
+Main started at e3d62d0 (docs only). No code or workflow changes in this run. Past Friday October 23, so no new features; nothing red to fix.
+
+### Verified, and how
+- e3d62d0: CI https://github.com/emily-bradley/personalized_communication_companion/actions/runs/50940681627 green on all five jobs, including `scripts/demo.sh` on Xcode 16 and Xcode 26. Xcode 27 push run https://github.com/emily-bradley/personalized_communication_companion/actions/runs/50940681653 green on attempt 1, including `scripts/demo.sh` on Xcode 27 (the iOS 26.2 job is skipped on push). Job conclusions via `gh api`.
+- No new scheduled Xcode 27 run since the Dec 21 green one (https://github.com/emily-bradley/personalized_communication_companion/actions/runs/50884486431); today's had not started at 07:56 Central.
+- No open issues, no unchecked PLAN.md items, the TestFlight workflow has never run, Team ID still the placeholder. No screens changed, so no screenshots were reviewed.
+- Flag, not edited: the Dec 21 run 4 and run 5 entries each carry a copy of the "1bacc76 (this run's first progress commit)" bullet. That flake and rerun belong to run 6 only (1bacc76 was pushed at 17:55 Central). Left in place under the rule against deleting text written by another run.
+
+### Next
+- Check CI for this commit, then read today's scheduled Xcode 27 run once it finishes.
+
+### Needs Emily
+- Unchanged from Dec 18 run 1. No notification sent, since nothing new needs her.
