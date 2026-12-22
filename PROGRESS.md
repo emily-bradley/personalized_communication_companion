@@ -4426,6 +4426,7 @@ Main started at d156924 (docs only). No code or workflow changes in this run. Pa
 - Its iOS 26.2 log shows `test exit 0`, "on device: true", and the results printed 18 seconds after Listen started, so no `simctl` call hung and the Dec 18 limit (0c223b2) was not needed. That limit is still unproven on a real hang. The Dec 16 and 17 cause ("on device: false") varies by runner and can come back.
 - d156924: CI https://github.com/emily-bradley/personalized_communication_companion/actions/runs/50863369499 green on all five jobs, including `scripts/demo.sh` on Xcode 16 and Xcode 26. Xcode 27 push run https://github.com/emily-bradley/personalized_communication_companion/actions/runs/50863369617 green, including `scripts/demo.sh` on Xcode 27 (the iOS 26.2 job is skipped on push). Job conclusions via `gh api`.
 - No open issues, no unchecked PLAN.md items, the TestFlight workflow has never run, Team ID still the placeholder. No screens changed, so no screenshots were reviewed.
+- 1bacc76 (this run's first progress commit): CI https://github.com/emily-bradley/personalized_communication_companion/actions/runs/50929960052 attempt 1 red on `Build and test (Xcode 27, iOS 27 Simulator)`: `CoreFlowUITests.testAccessibilityXLScreens` lost the app after 1023 seconds ("kAXErrorServerNotFound"), then the launch retry failed with "Application com.emilykenney.selvo is unknown to FrontBoard". `scripts/demo.sh (Xcode 27)` green. Reading taken: Simulator flake on a slow runner, not Selvo (docs only commit, same code green three times today), as on Dec 7 and Dec 16. Reran failed jobs once through `rerun-failed-jobs`; attempt 2 green. The CI workflow for 1bacc76 is green on all five jobs. Logs and conclusions via `gh api`.
 
 ### Next
 - Check CI for this commit, then read the next scheduled Xcode 27 run.
@@ -4441,6 +4442,7 @@ Main started at 37b2f4f (docs only). No code or workflow changes in this run. Pa
 - 37b2f4f: CI https://github.com/emily-bradley/personalized_communication_companion/actions/runs/50888485376 green on all five jobs, including `scripts/demo.sh` on Xcode 16 and Xcode 26. Xcode 27 push run https://github.com/emily-bradley/personalized_communication_companion/actions/runs/50888485209 green, including `scripts/demo.sh` on Xcode 27 (the iOS 26.2 job is skipped on push). Job conclusions via `gh api`.
 - No new scheduled Xcode 27 run since today's green one (https://github.com/emily-bradley/personalized_communication_companion/actions/runs/50884486431).
 - No open issues, no unchecked PLAN.md items, the TestFlight workflow has never run, Team ID still the placeholder. No screens changed, so no screenshots were reviewed.
+- 1bacc76 (this run's first progress commit): CI https://github.com/emily-bradley/personalized_communication_companion/actions/runs/50929960052 attempt 1 red on `Build and test (Xcode 27, iOS 27 Simulator)`: `CoreFlowUITests.testAccessibilityXLScreens` lost the app after 1023 seconds ("kAXErrorServerNotFound"), then the launch retry failed with "Application com.emilykenney.selvo is unknown to FrontBoard". `scripts/demo.sh (Xcode 27)` green. Reading taken: Simulator flake on a slow runner, not Selvo (docs only commit, same code green three times today), as on Dec 7 and Dec 16. Reran failed jobs once through `rerun-failed-jobs`; attempt 2 green. The CI workflow for 1bacc76 is green on all five jobs. Logs and conclusions via `gh api`.
 
 ### Next
 - Check CI for this commit, then read the next scheduled Xcode 27 run.
@@ -4448,7 +4450,7 @@ Main started at 37b2f4f (docs only). No code or workflow changes in this run. Pa
 ### Needs Emily
 - Unchanged from Dec 18 run 1. No notification sent, since nothing new needs her.
 
-## 2026-12-21, build run 6 (17:55 Central start): main green on every push job; no changes
+## 2026-12-21, build run 6 (17:55 to about 19:10 Central): Xcode 27 push run red once on a Simulator launch flake, green on rerun; no code changes
 
 Main started at a0b8358 (docs only). No code or workflow changes in this run. Past Friday October 23, so no new features; nothing red to fix.
 
@@ -4456,6 +4458,7 @@ Main started at a0b8358 (docs only). No code or workflow changes in this run. Pa
 - a0b8358: CI https://github.com/emily-bradley/personalized_communication_companion/actions/runs/50908574602 green on all five jobs, including `scripts/demo.sh` on Xcode 16 and Xcode 26. Xcode 27 push run https://github.com/emily-bradley/personalized_communication_companion/actions/runs/50908574727 green, including `scripts/demo.sh` on Xcode 27 (the iOS 26.2 job is skipped on push). Job conclusions via `gh api`.
 - No new scheduled Xcode 27 run since today's green one (https://github.com/emily-bradley/personalized_communication_companion/actions/runs/50884486431).
 - No open issues, no unchecked PLAN.md items, the TestFlight workflow has never run, Team ID still the placeholder. No screens changed, so no screenshots were reviewed.
+- 1bacc76 (this run's first progress commit): CI https://github.com/emily-bradley/personalized_communication_companion/actions/runs/50929960052 attempt 1 red on `Build and test (Xcode 27, iOS 27 Simulator)`: `CoreFlowUITests.testAccessibilityXLScreens` lost the app after 1023 seconds ("kAXErrorServerNotFound"), then the launch retry failed with "Application com.emilykenney.selvo is unknown to FrontBoard". `scripts/demo.sh (Xcode 27)` green. Reading taken: Simulator flake on a slow runner, not Selvo (docs only commit, same code green three times today), as on Dec 7 and Dec 16. Reran failed jobs once through `rerun-failed-jobs`; attempt 2 green. The CI workflow for 1bacc76 is green on all five jobs. Logs and conclusions via `gh api`.
 
 ### Next
 - Check CI for this commit, then read the next scheduled Xcode 27 run.
