@@ -1,56 +1,76 @@
-} (error = Error Domain=FBSOpenApplicationServiceErrorDomain Code=1 "Simulator device failed to launch com.emilykenney.selvo." UserInfo={NSLocalizedDescription=Simulator device failed to launch com.emilykenney.selvo., NSUnderlyingError=0x793bd34f60 {Error Domain=FBSOpenApplicationServiceErrorDomain Code=1 "The request to open "com.emilykenney.selvo" failed." UserInfo={BSErrorCodeDescription=RequestDenied, NSLocalizedDescription=The request to open "com.emilykenney.selvo" failed., NSUnderlyingError=0x793bd34cf0 {Error Domain=FBSOpenApplicationErrorDomain Code=4 "Application "com.emilykenney.selvo" is unknown to FrontBoard." UserInfo={BSErrorCodeDescription=NotFound, NSLocalizedFailureReason=Application "com.emilykenney.selvo" is unknown to FrontBoard.}}, FBSOpenApplicationRequestID=0x8bde, NSLocalizedFailureReason=The request was denied by service delegate (SBMainWorkspace) for reason: NotFound ("Application "com.emilykenney.selvo" is unknown to FrontBoard").}}, NSLocalizedFailureReason=The request was denied by service delegate (SBMainWorkspace) for reason: NotFound ("Application "com.emilykenney.selvo" is unknown to FrontBoard")., FBSOpenApplicationRequestID=0x8bde, SimCallingSelector=launchApplicationWithID:options:pid:error:, BSErrorCodeDescription=RequestDenied})
-2026-12-21 23:58:08.216 xcodebuild[1545:8191] [MT] IDELaunchReport: 2fc6fdb3a8594140:2fc6fdb3a8596180:Launching SelvoTests Finished with error: Simulator device failed to launch com.emilykenney.selvo.
-    SimCallingSelector = "launchApplicationWithID:options:pid:error:";
-The request to open "com.emilykenney.selvo" failed.
-    "operation_errorCode" = 1;
-    "operation_errorDomain" = FBSOpenApplicationServiceErrorDomain;
-    "operation_errorWorker" = IDELaunchiPhoneSimulatorLauncher;
-    "operation_error_reportable" = 1;
-2026-12-21 23:58:08.343 xcodebuild[1545:8191] [MT] IDELaunchReport: 2fc6fdb3a8594140:2fc6fdb3a8594140: Finished with error: Simulator device failed to launch com.emilykenney.selvo.
-    SimCallingSelector = "launchApplicationWithID:options:pid:error:";
-The request to open "com.emilykenney.selvo" failed.
-    "operation_errorCode" = 1;
-    "operation_errorDomain" = FBSOpenApplicationServiceErrorDomain;
-    "operation_errorWorker" = IDELaunchiPhoneSimulatorLauncher;
-    "operation_error_reportable" = 1;
-*** If you believe this error represents a bug, please attach the result bundle at /Users/runner/work/personalized_communication_companion/personalized_communication_companion/build/DerivedData/Logs/Test/Test-Selvo-2026.12.21_23-56-19-+0000.xcresult
-2026-12-21 23:59:48.436 xcodebuild[1545:14229]  iOSSimulator: 📱<DVTiPhoneSimulator (0x793e1cc400), iPhone 16, unknown class, 27.2 (24B8117), 105B9219-E216-400D-ABF6-DA3954014664> unable to connect to "com.apple.instruments.deviceservice.lockdown" (Error Domain=DVTiPhoneSimulatorErrorDomain Code=-1 "DTServiceHubClient failed to bless service hub for simulator iPhone 16 (105B9219-E216-400D-ABF6-DA3954014664)" UserInfo={NSLocalizedDescription=DTServiceHubClient failed to bless service hub for simulator iPhone 16 (105B9219-E216-400D-ABF6-DA3954014664), NSUnderlyingError=0x793bcdef70 {Error Domain=DTServiceHubClient Code=2 "Connection to Simulator service hub (3149) interrupted. Simulator service hub IS still alive." UserInfo={NSLocalizedDescription=Connection to Simulator service hub (3149) interrupted. Simulator service hub IS still alive.}}})
-Test Suite 'All tests' started at 2026-12-22 00:00:52.157.
-Test Suite 'SelvoUITests.xctest' started at 2026-12-22 00:00:52.165.
-Test Suite 'AccessibilityAuditUITests' started at 2026-12-22 00:00:52.166.
-2026-12-22 00:00:55.169 xcodebuild[1545:8191] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
-2026-12-22 00:01:22.870 xcodebuild[1545:8191] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
-2026-12-22 00:01:39.472 xcodebuild[1545:8191] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
-2026-12-22 00:02:23.097 xcodebuild[1545:8191] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
-/Users/runner/work/personalized_communication_companion/personalized_communication_companion/SelvoUITests/AccessibilityAuditUITests.swift:24: error: -[SelvoUITests.AccessibilityAuditUITests testSetupTextSizeStep] : Failed to terminate com.emilykenney.selvo:7217: Failed to terminate com.emilykenney.selvo:0
-Test Case '-[SelvoUITests.AccessibilityAuditUITests testSetupTextSizeStep]' failed (84.116 seconds).
-Test Suite 'AccessibilityAuditUITests' failed at 2026-12-22 00:07:04.453.
-	 Executed 5 tests, with 1 failure (0 unexpected) in 372.242 (372.287) seconds
-Test Suite 'CoreFlowUITests' started at 2026-12-22 00:07:04.461.
-2026-12-22 00:07:05.687 xcodebuild[1545:8191] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
-2026-12-22 00:07:19.961 xcodebuild[1545:8191] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
-/Users/runner/work/personalized_communication_companion/personalized_communication_companion/SelvoUITests/CoreFlowUITests.swift:123: error: -[SelvoUITests.CoreFlowUITests testAccessibilityXLScreens] : Failed to get matching snapshots: Error getting main window kAXErrorServerNotFound
-Test Case '-[SelvoUITests.CoreFlowUITests testAccessibilityXLScreens]' failed (1023.338 seconds).
-2026-12-22 00:24:24.862 xcodebuild[1545:8191] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
-2026-12-22 00:28:11.694 xcodebuild[1545:8191] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
-2026-12-22 00:28:50.191 xcodebuild[1545:8191] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
-2026-12-22 00:29:02.879 xcodebuild[1545:8191] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
-2026-12-22 00:29:29.764 xcodebuild[1545:8191] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
-Test Suite 'CoreFlowUITests' failed at 2026-12-22 00:29:41.379.
-	 Executed 5 tests, with 1 failure (0 unexpected) in 1356.890 (1356.918) seconds
-Test Suite 'DemoWalkUITests' started at 2026-12-22 00:29:41.382.
-2026-12-22 00:29:42.529 xcodebuild[1545:8191] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
-2026-12-22 00:30:07.211 xcodebuild[1545:8191] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
-2026-12-22 00:30:30.102 xcodebuild[1545:8191] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
-2026-12-22 00:31:06.688 xcodebuild[1545:8191] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
-2026-12-22 00:31:38.279 xcodebuild[1545:8191] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
-Test Suite 'DemoWalkUITests' passed at 2026-12-22 00:31:49.364.
-	 Executed 5 tests, with 0 failures (0 unexpected) in 127.979 (127.981) seconds
-Test Suite 'SelvoUITests.xctest' failed at 2026-12-22 00:31:49.365.
-	 Executed 15 tests, with 2 failures (0 unexpected) in 1857.110 (1857.199) seconds
-Test Suite 'All tests' failed at 2026-12-22 00:31:49.365.
-	 Executed 15 tests, with 2 failures (0 unexpected) in 1857.110 (1857.208) seconds
-Testing failed:
-	Simulator device failed to launch com.emilykenney.selvo.
-	Selvo encountered an error (Failed to install or launch the test runner. (Underlying Error: Simulator device failed to launch com.emilykenney.selvo. The request was denied by service delegate (SBMainWorkspace) for reason: NotFound ("Application "com.emilykenney.selvo" is unknown to FrontBoard"). (Underlying Error: The request to open "com.emilykenney.selvo" failed. The request was denied by service delegate (SBMainWorkspace) for reason: NotFound ("Application "com.emilykenney.selvo" is unknown to FrontBoard"). (Underlying Error: The operation couldn’t be completed. Application "com.emilykenney.selvo" is unknown to FrontBoard.))))
-** TEST FAILED **
+Test Suite 'All tests' started at 2026-12-22 00:41:03.235.
+Test Suite 'SelvoTests.xctest' started at 2026-12-22 00:41:03.238.
+Test Suite 'ComponentSizingTests' started at 2026-12-22 00:41:03.238.
+Test Suite 'ComponentSizingTests' passed at 2026-12-22 00:41:03.566.
+	 Executed 8 tests, with 0 failures (0 unexpected) in 0.174 (0.328) seconds
+Test Suite 'LaunchTests' started at 2026-12-22 00:41:03.567.
+Test Suite 'LaunchTests' passed at 2026-12-22 00:41:05.576.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 1.923 (2.009) seconds
+Test Suite 'NavigationTests' started at 2026-12-22 00:41:05.576.
+Test Suite 'NavigationTests' passed at 2026-12-22 00:41:11.092.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 5.514 (5.515) seconds
+Test Suite 'ScreenshotTests' started at 2026-12-22 00:41:11.092.
+IOSurfaceClientSetSurfaceNotify failed e00002c7
+2026-12-22 00:41:12.611060+0000 Selvo[3565:17184] fopen failed for data file: errno = 2 (No such file or directory)
+2026-12-22 00:41:13.339950+0000 Selvo[3565:17184] fopen failed for data file: errno = 2 (No such file or directory)
+2026-12-22 00:41:13.368614+0000 Selvo[3565:17184] [error] building pipeline path_exterior-jba10la4feba4 took 0.758033 seconds
+2026-12-22 00:45:31.549777+0000 Selvo[3565:34444] [error] building pipeline primitive_color-fica8eca3ge2ba4 took 0.975966 seconds
+Test Suite 'ScreenshotTests' passed at 2026-12-22 00:45:33.260.
+	 Executed 13 tests, with 0 failures (0 unexpected) in 261.081 (262.168) seconds
+Test Suite 'SpeakTests' started at 2026-12-22 00:45:33.261.
+Test Suite 'SpeakTests' passed at 2026-12-22 00:45:54.182.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 20.810 (20.921) seconds
+Test Suite 'SpeechFileProbeTests' started at 2026-12-22 00:45:54.182.
+SPEECHPROBE file from the Mac: frames 37035, sample rate 22050.0
+SPEECHPROBE speech authorization: 0 (3 is authorized)
+SPEECHPROBE dictation reserve en_US: true
+SPEECHPROBE dictation asset status before: installed
+SPEECHPROBE dictation no install needed
+SPEECHPROBE dictation asset status after: installed
+SPEECHPROBE dictation failed: SFSpeechErrorDomain 3 Audio format is not supported
+Test Suite 'SpeechFileProbeTests' passed at 2026-12-22 00:46:14.998.
+	 Executed 1 test, with 0 failures (0 unexpected) in 20.814 (20.815) seconds
+Test Suite 'SpeechProbeTests' started at 2026-12-22 00:46:14.999.
+SPEECHPROBE transcriber available: false
+SPEECHPROBE dictation transcriber locale: en_US
+SPEECHPROBE older recognizer on device: true
+SPEECHPROBE no supported locale for en-US
+Test Suite 'SpeechProbeTests' passed at 2026-12-22 00:46:15.564.
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.564 (0.565) seconds
+Test Suite 'SelvoTests.xctest' passed at 2026-12-22 00:46:15.564.
+	 Executed 30 tests, with 0 failures (0 unexpected) in 310.881 (312.326) seconds
+Test Suite 'All tests' passed at 2026-12-22 00:46:15.566.
+	 Executed 30 tests, with 0 failures (0 unexpected) in 310.881 (312.331) seconds
+Test Suite 'All tests' started at 2026-12-22 00:47:56.029.
+Test Suite 'SelvoUITests.xctest' started at 2026-12-22 00:47:56.032.
+Test Suite 'AccessibilityAuditUITests' started at 2026-12-22 00:47:56.033.
+2026-12-22 00:47:59.895 xcodebuild[1596:8186] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-22 00:48:32.505 xcodebuild[1596:8186] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-22 00:49:03.222 xcodebuild[1596:8186] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-22 00:49:38.326 xcodebuild[1596:8186] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-22 00:50:02.158 xcodebuild[1596:8186] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+Test Suite 'AccessibilityAuditUITests' passed at 2026-12-22 00:50:47.771.
+	 Executed 5 tests, with 0 failures (0 unexpected) in 171.715 (171.738) seconds
+Test Suite 'CoreFlowUITests' started at 2026-12-22 00:50:47.772.
+2026-12-22 00:50:48.916 xcodebuild[1596:8186] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-22 00:50:59.422 xcodebuild[1596:8186] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-22 00:51:45.762 xcodebuild[1596:8186] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-22 00:52:05.402 xcodebuild[1596:8186] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-22 00:52:52.906 xcodebuild[1596:8186] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-22 00:53:08.242 xcodebuild[1596:8186] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-22 00:53:41.313 xcodebuild[1596:8186] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+Test Suite 'CoreFlowUITests' passed at 2026-12-22 00:53:54.167.
+	 Executed 5 tests, with 0 failures (0 unexpected) in 186.391 (186.395) seconds
+Test Suite 'DemoWalkUITests' started at 2026-12-22 00:53:54.168.
+2026-12-22 00:53:55.260 xcodebuild[1596:8186] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-22 00:54:27.687 xcodebuild[1596:8186] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-22 00:55:05.819 xcodebuild[1596:8186] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-22 00:55:45.634 xcodebuild[1596:8186] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-22 00:56:36.727 xcodebuild[1596:8186] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+Test Suite 'DemoWalkUITests' passed at 2026-12-22 00:56:51.796.
+	 Executed 5 tests, with 0 failures (0 unexpected) in 177.624 (177.628) seconds
+Test Suite 'SelvoUITests.xctest' passed at 2026-12-22 00:56:51.797.
+	 Executed 15 tests, with 0 failures (0 unexpected) in 535.731 (535.765) seconds
+Test Suite 'All tests' passed at 2026-12-22 00:56:51.798.
+	 Executed 15 tests, with 0 failures (0 unexpected) in 535.731 (535.769) seconds
+** TEST SUCCEEDED **
