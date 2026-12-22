@@ -10,6 +10,16 @@ Live URL: **https://selvo-website.pages.dev** (Cloudflare Pages connected Oct 22
 4. Update the website artboards to the four reworded lines (people who cannot read), listed in `docs/DECISIONS.md`.
 5. Before a public launch: `PUBLIC_WAITLIST_URL` for the early-access form, photos of Lucas, the three family FAQ answers, the article date. Full list in `docs/LAUNCH-CHECKLIST.md`.
 
+## 2026-12-22, about 12:00pm Central (post-demo check)
+
+Live URL: https://selvo-website.pages.dev (Cloudflare Pages check on e8c4619: success).
+
+**Readings taken:** past the Friday freeze, so only red CI, live-site bugs, and demo blockers were in scope. None found in CI or the Cloudflare check. No site code changed. GitHub refused access to `selvo-website` from this scheduled run.
+
+**Verified and how:** Website CI on e8c4619 green: https://github.com/emily-bradley/personalized_communication_companion/actions/runs/51104358021 (read through `gh api`). WebFetch on pages.dev was withdrawn waiting for approval, so the live pages were not opened. No screenshots reviewed since nothing changed.
+
+**Next:** nothing planned. Needs Emily is unchanged (list at the top); she can pause this scheduled task.
+
 ## 2026-12-22, about 10:00am Central (post-demo check)
 
 Live URL: https://selvo-website.pages.dev (Cloudflare Pages check on 64cce2f: success).
