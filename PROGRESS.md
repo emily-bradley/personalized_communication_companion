@@ -4581,8 +4581,11 @@ Main started at 80f9ba5 (docs only). No code or workflow changes in this run. Pa
 - Today's scheduled Xcode 27 run had not started at 10:00 Central; the latest one (https://github.com/emily-bradley/personalized_communication_companion/actions/runs/51124194719) is green.
 - No open issues, no unchecked PLAN.md items, the TestFlight workflow has never run, Team ID still the placeholder in `Config/Signing.xcconfig`. No screens changed, so no screenshots were reviewed.
 
+- 92e46b2 (this run's first progress commit): CI https://github.com/emily-bradley/personalized_communication_companion/actions/runs/51374948192 attempt 1 red on `Build, test, screenshots`: `AccessibilityAuditUITests.testHelp` hit "Audit failed to complete in time" on all three in-test audit attempts. Every other test and job passed, including both `scripts/demo.sh` jobs. Reading taken: slow runner, not Selvo (docs only commit, same code green at 80f9ba5 an hour earlier), as on Oct 22, Nov 11, Nov 26 and Dec 16. Reran failed jobs once through `rerun-failed-jobs`; attempt 2 green on all five jobs. Xcode 27 push run https://github.com/emily-bradley/personalized_communication_companion/actions/runs/51374945462 green. Logs and conclusions via `gh api`.
+
 ### Next
 - Check CI for this commit, then read today's scheduled Xcode 27 run once it finishes.
+- If the Help audit timeout keeps recurring, consider giving that screen's audit more settle time; not changed now since it is a runner flake and passed on rerun.
 
 ### Needs Emily
 - Unchanged from Dec 18 run 1. No notification sent, since nothing new needs her.
