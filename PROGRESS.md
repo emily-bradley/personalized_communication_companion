@@ -4679,3 +4679,18 @@ Main started at f91f72b (docs only). No code or workflow changes in this run. Pa
 
 ### Needs Emily
 - Unchanged from Dec 18 run 1. No notification sent, since nothing new needs her.
+
+## 2026-12-24, build run 3 (11:55 Central start): scheduled Xcode 27 run red once on a Simulator flake; green on rerun; no code changes
+
+Main started at 92dd79c (docs only). No code or workflow changes in this run. Past Friday October 23, so no new features.
+
+### Verified, and how
+- 92dd79c: CI https://github.com/emily-bradley/personalized_communication_companion/actions/runs/51619482639 green on all five jobs, including `scripts/demo.sh` on Xcode 16 and Xcode 26. Xcode 27 push run https://github.com/emily-bradley/personalized_communication_companion/actions/runs/51619482462 green, including `scripts/demo.sh` on Xcode 27. Job conclusions via `gh api`.
+- Today's scheduled Xcode 27 run https://github.com/emily-bradley/personalized_communication_companion/actions/runs/51632395984 attempt 1: both demo.sh jobs green. `Build and test (Xcode 27, iOS 27 Simulator)` red: all 30 unit tests and 14 of 15 UI tests passed; `DemoWalkUITests.testSetupTogetherFinishesAtHome` lost the app while waiting for the Name field ("application com.emilykenney.selvo is not running"), with no crash report found. Reading taken: Simulator flake, not Selvo (same code green on push today and on every run since Dec 21), as on Dec 7, 9, 14 and 21. Reran failed jobs once through `rerun-failed-jobs`; attempt 2 green on all three jobs. Logs via `gh api`.
+- No open issues, no unchecked PLAN.md items, the TestFlight workflow has never run, Team ID still the placeholder. No screens changed, so no screenshots were reviewed.
+
+### Next
+- Check CI for this commit. If `testSetupTogetherFinishesAtHome` loses the app again this week, consider relaunching the app once inside `tapAndType` when it is not running.
+
+### Needs Emily
+- Unchanged from Dec 18 run 1. No notification sent, since nothing new needs her.
