@@ -4787,3 +4787,18 @@ Main started at bd061dc (docs only). No code or workflow changes in this run. Pa
 
 ### Needs Emily
 - Unchanged from Dec 18 run 1. Nothing new to do; she was notified that today's scheduled Xcode 27 run stayed red on a Simulator flake.
+
+## 2026-12-25, build run 4 (13:55 Central start): main green on every push job; no changes
+
+Main started at 1f8de7f (docs only). No code or workflow changes in this run. Past Friday October 23, so no new features; nothing red to fix on push.
+
+### Verified, and how
+- 1f8de7f: CI https://github.com/emily-bradley/personalized_communication_companion/actions/runs/51831124048 green on all five jobs, including `scripts/demo.sh` on Xcode 16 and Xcode 26. Xcode 27 push run https://github.com/emily-bradley/personalized_communication_companion/actions/runs/51831124185 green, including `scripts/demo.sh` on Xcode 27 (the iOS 26.2 job is skipped on push). Job conclusions via `gh api`.
+- No new scheduled run since run 3; today's red scheduled run (Simulator flake, see run 3) is unchanged.
+- No unchecked PLAN.md items, Team ID still the placeholder. No screens changed, so no screenshots were reviewed.
+
+### Next
+- Check CI for this commit. Read the Dec 26 scheduled Xcode 27 run (about 11:15 Central) and follow the run 3 note if the iOS 26.2 Listen step fails again.
+
+### Needs Emily
+- Unchanged from Dec 18 run 1. No notification sent; she already heard about today's Simulator flake.
