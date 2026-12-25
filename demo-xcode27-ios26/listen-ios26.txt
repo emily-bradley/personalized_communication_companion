@@ -1,12 +1,22 @@
-    iPhone 16 (F58FD733-B760-4AA6-AB9E-2948ADFAD50B) (Booted) 
+    iPhone 16 (D2CFF548-EE09-48A4-9B9C-5D455A9208BE) (Booted) 
 test exit 0
-2026-12-24 17:33:31.955 xcodebuild[18613:57321] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
-	 Executed 1 test, with 0 failures (0 unexpected) in 39.192 (39.197) seconds
-	 Executed 1 test, with 0 failures (0 unexpected) in 39.192 (39.199) seconds
-	 Executed 1 test, with 0 failures (0 unexpected) in 39.192 (39.201) seconds
+2026-12-25 17:33:55.367 xcodebuild[14396:49332] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+	 Executed 1 test, with 0 failures (0 unexpected) in 38.816 (38.820) seconds
+	 Executed 1 test, with 0 failures (0 unexpected) in 38.816 (38.822) seconds
+	 Executed 1 test, with 0 failures (0 unexpected) in 38.816 (38.825) seconds
 ** TEST SUCCEEDED **
-2026-12-24 17:33:47.211 Df Selvo[23931:1112e] [com.emilykenney.selvo:listen] Asking for speech and microphone permission
-2026-12-24 17:33:52.569 Df Selvo[23931:1112e] [com.emilykenney.selvo:listen] Starting recognition, on device: true, sample rate 48000.000000
-2026-12-24 17:33:58.601 Df Selvo[23931:1112e] [com.emilykenney.selvo:listen] Stopped listening
-2026-12-24 17:33:58.673 Df Selvo[23931:1112e] [com.emilykenney.selvo:listen] Recognition session ended: kAFAssistantErrorDomain 1110
-2026-12-24 17:33:59.146 Df Selvo[23931:1112e] [com.emilykenney.selvo:listen] Stopped listening
+log query 1 found no listen lines
+An error was encountered processing the command (domain=com.apple.CoreSimulator.SimError, code=405):
+Process spawn via launchd failed because device is not booted.
+Underlying error (domain=com.apple.SimLaunchHostService.RequestError, code=3):
+	Bad or unknown session: com.apple.CoreSimulator.SimDevice.D2CFF548-EE09-48A4-9B9C-5D455A9208BE
+log query 2 found no listen lines
+An error was encountered processing the command (domain=com.apple.CoreSimulator.SimError, code=405):
+Process spawn via launchd failed because device is not booted.
+Underlying error (domain=com.apple.SimLaunchHostService.RequestError, code=3):
+	Bad or unknown session: com.apple.CoreSimulator.SimDevice.D2CFF548-EE09-48A4-9B9C-5D455A9208BE
+log query 3 found no listen lines
+An error was encountered processing the command (domain=com.apple.CoreSimulator.SimError, code=405):
+Process spawn via launchd failed because device is not booted.
+Underlying error (domain=com.apple.SimLaunchHostService.RequestError, code=3):
+	Bad or unknown session: com.apple.CoreSimulator.SimDevice.D2CFF548-EE09-48A4-9B9C-5D455A9208BE
