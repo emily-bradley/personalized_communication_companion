@@ -4769,3 +4769,21 @@ Main started at fde34f6 (docs only). No code or workflow changes in this run. Pa
 
 ### Needs Emily
 - Unchanged from Dec 18 run 1. No notification sent, since nothing new needs her.
+
+## 2026-12-25, build run 3 (11:55 Central start): today's scheduled Xcode 27 run red on the iOS 26.2 Listen job, twice, on Simulator failures; demo.sh green everywhere; no code changes
+
+Main started at bd061dc (docs only). No code or workflow changes in this run. Past Friday October 23, so no new features.
+
+### Verified, and how
+- bd061dc: CI https://github.com/emily-bradley/personalized_communication_companion/actions/runs/51810557354 green on all five jobs, including `scripts/demo.sh` on Xcode 16 and Xcode 26. Xcode 27 push run https://github.com/emily-bradley/personalized_communication_companion/actions/runs/51810557400 green, including `scripts/demo.sh` on Xcode 27. Job conclusions via `gh api`.
+- Today's scheduled Xcode 27 run https://github.com/emily-bradley/personalized_communication_companion/actions/runs/51820125075 is red on `scripts/demo.sh and Listen (Xcode 27, iOS 26.2 Simulator added)`, step "Listen on the iOS 26.2 Simulator". The other two jobs, including `scripts/demo.sh (Xcode 27)`, are green, and the demo.sh part of the failing job passed too.
+  - Attempt 1: `testListenShowsListeningAndStops` passed ("test exit 0"), then all three log queries failed with "Process spawn via launchd failed because device is not booted ... Bad or unknown session", so "on device: true" could not be read. First time this message appears in PROGRESS.md.
+  - Reran failed jobs once through `rerun-failed-jobs`. Attempt 2: the test runner crashed with "signal abrt while preparing to run tests" on both in-step tries, then log show returned no Selvo lines ("getpwuid_r did not find a match for uid 501").
+  - Reading taken: Simulator flake, not Selvo. Same code and same runner image (xcode-27-arm64 20261216.0451.1) as the green scheduled run on Dec 24; two different failure modes, both inside the Simulator. Not demo-blocking. No second rerun and no speculative workflow change, since neither failure can be reproduced here.
+- No open issues, no unchecked PLAN.md items, the TestFlight workflow has never run, Team ID still the placeholder. No screens changed, so no screenshots were reviewed.
+
+### Next
+- Read the next scheduled Xcode 27 run (Dec 26 about 11:15 Central). If the iOS 26.2 Listen step fails again with "Bad or unknown session", consider a `simctl shutdown` before the post-test `simctl boot` in `.github/workflows/demo-xcode27.yml`.
+
+### Needs Emily
+- Unchanged from Dec 18 run 1. Nothing new to do; she was notified that today's scheduled Xcode 27 run stayed red on a Simulator flake.
