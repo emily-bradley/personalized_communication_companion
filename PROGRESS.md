@@ -4892,3 +4892,22 @@ Main started at f1fa92a (docs only). No code or workflow changes in this run. Pa
 
 ### Needs Emily
 - Unchanged from Dec 18 run 1. No notification sent, since nothing new needs her.
+
+## 2026-12-28, build run 5 (15:55 Central start): scheduled Xcode 27 run red on the iOS 26.2 Listen log queries; fixed and verified green
+
+Main started at 1d21c7c (docs only). Past Friday October 23, so no new features; this run fixed red CI only.
+
+### What changed
+- c39bfbf `ci:` in `.github/workflows/demo-xcode27.yml`, the iOS 26.2 Listen step now shuts down and boots the Simulator before the next log query when `log show` answers "Bad or unknown session". The normal path is unchanged. This is the fix the Dec 25 run 3 note proposed if the failure came back.
+
+### Verified, and how
+- Today's scheduled Xcode 27 run https://github.com/emily-bradley/personalized_communication_companion/actions/runs/52382608133 was red: `testListenShowsListeningAndStops` passed ("test exit 0"), then all three log queries failed with "Process spawn via launchd failed because device is not booted ... Bad or unknown session". Same failure as Dec 25 run 3 attempt 1. Read through the job log via `gh api`.
+- c39bfbf: CI https://github.com/emily-bradley/personalized_communication_companion/actions/runs/52393955886 green, including `scripts/demo.sh` on Xcode 16 and Xcode 26. Xcode 27 push run https://github.com/emily-bradley/personalized_communication_companion/actions/runs/52393955817 green.
+- Dispatched the Xcode 27 workflow on main so the iOS 26.2 job would run: https://github.com/emily-bradley/personalized_communication_companion/actions/runs/52393966452 green on all three jobs, including `scripts/demo.sh` on Xcode 27. In its log, query 1 hit "Bad or unknown session" again, the new reboot ran, and query 2 found Selvo's listen line with "on device: true". So the failure reproduced and the fix handled it.
+- No screens changed, so no screenshots were reviewed. No unchecked PLAN.md items.
+
+### Next
+- Read the next scheduled Xcode 27 run (Dec 29, cron 10:17 UTC, recent runs started later in the day).
+
+### Needs Emily
+- Unchanged from Dec 18 run 1.
