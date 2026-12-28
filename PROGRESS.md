@@ -4877,3 +4877,18 @@ Main started at f0eab25 (docs only). No code or workflow changes in this run. Pa
 
 ### Needs Emily
 - Unchanged from Dec 18 run 1. No notification sent, since nothing new needs her.
+
+## 2026-12-28, build run 4 (13:55 Central start): main green on every push job; no changes
+
+Main started at f1fa92a (docs only). No code or workflow changes in this run. Past Friday October 23, so no new features; nothing red to fix on push.
+
+### Verified, and how
+- f1fa92a: CI https://github.com/emily-bradley/personalized_communication_companion/actions/runs/52352525749 green, including `scripts/demo.sh` on Xcode 16 and Xcode 26. Xcode 27 push run https://github.com/emily-bradley/personalized_communication_companion/actions/runs/52352525694 green, including `scripts/demo.sh` on Xcode 27. Run conclusions via `gh api`.
+- Today's scheduled Xcode 27 run (cron 10:17 UTC; recent runs started near 17:15 UTC) had still not fired as of 19:55 UTC. GitHub may have skipped it; nothing to fix here. The Dec 25 red run (Simulator flake, see Dec 25 run 3) is still the latest scheduled run.
+- No unchecked PLAN.md items. No screens changed, so no screenshots were reviewed.
+
+### Next
+- Check CI for this commit. Read the next scheduled Xcode 27 run once it fires and follow the Dec 25 run 3 note if the iOS 26.2 Listen step fails again.
+
+### Needs Emily
+- Unchanged from Dec 18 run 1. No notification sent, since nothing new needs her.
