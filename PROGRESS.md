@@ -4972,3 +4972,17 @@ Main started at 9695a83 (docs only). No code or workflow changes in this run. Pa
 
 ### Needs Emily
 - Unchanged from Dec 18 run 1.
+
+## 2026-12-29, build run 4 (13:55 Central start): main green on every push job; no changes
+
+Main started at bd45341 (docs only). No code or workflow changes in this run. Past Friday October 23, so no new features; nothing red to fix.
+
+### Verified, and how
+- bd45341: CI https://github.com/emily-bradley/personalized_communication_companion/actions/runs/52589461613 green, including `scripts/demo.sh` on Xcode 16 and Xcode 26. Xcode 27 push run https://github.com/emily-bradley/personalized_communication_companion/actions/runs/52589461583 green, including `scripts/demo.sh` on Xcode 27. Run conclusions via `gh api`.
+- No unchecked PLAN.md items. No screens changed, so no screenshots were reviewed.
+
+### Next
+- Keep reading the scheduled Xcode 27 runs; nothing else is open.
+
+### Needs Emily
+- Unchanged from Dec 18 run 1.
