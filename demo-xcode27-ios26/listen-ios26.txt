@@ -1,17 +1,12 @@
-    iPhone 16 (81EA401E-A084-4A1F-851C-F8E148B556D5) (Booted) 
+    iPhone 16 (E1875C5C-76C6-49AF-8E3C-1FCCD010D0A7) (Booted) 
 test exit 0
-2026-12-28 22:39:11.429 xcodebuild[20718:63285] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
-	 Executed 1 test, with 0 failures (0 unexpected) in 45.657 (45.662) seconds
-	 Executed 1 test, with 0 failures (0 unexpected) in 45.657 (45.664) seconds
-	 Executed 1 test, with 0 failures (0 unexpected) in 45.657 (45.666) seconds
+2026-12-29 18:39:44.298 xcodebuild[17986:55096] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+	 Executed 1 test, with 0 failures (0 unexpected) in 38.201 (38.205) seconds
+	 Executed 1 test, with 0 failures (0 unexpected) in 38.201 (38.206) seconds
+	 Executed 1 test, with 0 failures (0 unexpected) in 38.201 (38.209) seconds
 ** TEST SUCCEEDED **
-log query 1 found no listen lines
-An error was encountered processing the command (domain=com.apple.CoreSimulator.SimError, code=405):
-Process spawn via launchd failed because device is not booted.
-Underlying error (domain=com.apple.SimLaunchHostService.RequestError, code=3):
-	Bad or unknown session: com.apple.CoreSimulator.SimDevice.81EA401E-A084-4A1F-851C-F8E148B556D5
-2026-12-28 22:39:38.954 Df Selvo[24918:11ec0] [com.emilykenney.selvo:listen] Asking for speech and microphone permission
-2026-12-28 22:39:45.634 Df Selvo[24918:11ec0] [com.emilykenney.selvo:listen] Starting recognition, on device: true, sample rate 48000.000000
-2026-12-28 22:39:50.596 Df Selvo[24918:11ec0] [com.emilykenney.selvo:listen] Stopped listening
-2026-12-28 22:39:50.665 Df Selvo[24918:11ec0] [com.emilykenney.selvo:listen] Recognition session ended: kAFAssistantErrorDomain 1110
-2026-12-28 22:39:51.150 Df Selvo[24918:11ec0] [com.emilykenney.selvo:listen] Stopped listening
+2026-12-29 18:40:02.816 Df Selvo[21292:fb32] [com.emilykenney.selvo:listen] Asking for speech and microphone permission
+2026-12-29 18:40:08.029 Df Selvo[21292:fb32] [com.emilykenney.selvo:listen] Starting recognition, on device: true, sample rate 48000.000000
+2026-12-29 18:40:16.345 Df Selvo[21292:fb32] [com.emilykenney.selvo:listen] Stopped listening
+2026-12-29 18:40:16.455 Df Selvo[21292:fb32] [com.emilykenney.selvo:listen] Recognition session ended: kAFAssistantErrorDomain 1110
+2026-12-29 18:40:16.946 Df Selvo[21292:fb32] [com.emilykenney.selvo:listen] Stopped listening
