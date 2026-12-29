@@ -4941,3 +4941,18 @@ Main started at dbd816f (docs only). No code or workflow changes in this run. Pa
 
 ### Needs Emily
 - Unchanged from Dec 18 run 1.
+
+## 2026-12-29, build run 2 (09:55 Central start): main green on every push job; no changes
+
+Main started at 67a3d91 (docs only). No code or workflow changes in this run. Past Friday October 23, so no new features; nothing red to fix.
+
+### Verified, and how
+- 67a3d91: CI https://github.com/emily-bradley/personalized_communication_companion/actions/runs/52535543824 green, including `scripts/demo.sh` on Xcode 16 and Xcode 26. Xcode 27 push run https://github.com/emily-bradley/personalized_communication_companion/actions/runs/52535543890 green, including `scripts/demo.sh` on Xcode 27. Job conclusions via `gh api`.
+- Today's scheduled Xcode 27 run (cron 10:17 UTC) had not fired as of 15:55 UTC. The Dec 28 dispatched run https://github.com/emily-bradley/personalized_communication_companion/actions/runs/52393966452 is still the latest proof of the iOS 26.2 Listen reboot path.
+- No unchecked PLAN.md items. No screens changed, so no screenshots were reviewed.
+
+### Next
+- Read today's scheduled Xcode 27 run once it fires and confirm the iOS 26.2 Listen reboot path holds.
+
+### Needs Emily
+- Unchanged from Dec 18 run 1.
