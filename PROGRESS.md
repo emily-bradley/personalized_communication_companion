@@ -4963,11 +4963,12 @@ Main started at 9695a83 (docs only). No code or workflow changes in this run. Pa
 
 ### Verified, and how
 - 9695a83: CI https://github.com/emily-bradley/personalized_communication_companion/actions/runs/52557783746 green, including `scripts/demo.sh` on Xcode 16 and Xcode 26. Xcode 27 push run https://github.com/emily-bradley/personalized_communication_companion/actions/runs/52557783692 green, including `scripts/demo.sh` on Xcode 27. Job conclusions via `gh api`.
-- Today's scheduled Xcode 27 run (cron 10:17 UTC) had not fired as of 17:55 UTC; yesterday's fired at 20:48 UTC. The Dec 28 dispatched run https://github.com/emily-bradley/personalized_communication_companion/actions/runs/52393966452 is still the latest proof of the iOS 26.2 Listen reboot path.
+- de95626 (this run's progress commit): CI https://github.com/emily-bradley/personalized_communication_companion/actions/runs/52580000329 green; Xcode 27 push run https://github.com/emily-bradley/personalized_communication_companion/actions/runs/52580000346 green.
+- Today's scheduled Xcode 27 run fired at 17:58 UTC on de95626: https://github.com/emily-bradley/personalized_communication_companion/actions/runs/52580395614 green on all three jobs, including `scripts/demo.sh` and Listen on iOS 26.2. Its log shows Selvo's listen line with "on device: true" on the first query; the stale session did not occur this time, so the reboot path was not exercised.
 - No unchecked PLAN.md items. No screens changed, so no screenshots were reviewed.
 
 ### Next
-- Read today's scheduled Xcode 27 run once it fires and confirm the iOS 26.2 Listen reboot path holds.
+- Keep reading the scheduled Xcode 27 runs; nothing else is open.
 
 ### Needs Emily
 - Unchanged from Dec 18 run 1.
