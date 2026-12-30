@@ -1,29 +1,12 @@
-    iPhone 16 (F446B374-75C3-442E-A45F-C744974B54AE) (Booted) 
-attempt 1: the test runner or the Simulator's accessibility server failed
-attempt 2: the test runner or the Simulator's accessibility server failed
-test exit 65
-2026-12-30 18:18:29.999 xcodebuild[25245:75688] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
-<unknown>:0: error: -[SelvoUITests.DemoWalkUITests testListenShowsListeningAndStops] : Failed to launch <XCUIApplicationImpl: 0x600000820080 com.emilykenney.selvo at /Users/runner/work/personalized_communication_companion/personalized_communication_companion/build/DerivedData-ios26/Build/Products/Debug-iphonesimulator/Selvo.app> via Xcode: Timed out while launching application via Xcode.
-Test Case '-[SelvoUITests.DemoWalkUITests testListenShowsListeningAndStops]' failed (509.287 seconds).
-Test Suite 'DemoWalkUITests' failed at 2026-12-30 18:25:54.686.
-	 Executed 1 test, with 1 failure (0 unexpected) in 509.287 (509.294) seconds
-Test Suite 'SelvoUITests.xctest' failed at 2026-12-30 18:25:55.474.
-	 Executed 1 test, with 1 failure (0 unexpected) in 509.287 (510.083) seconds
-Test Suite 'Selected tests' failed at 2026-12-30 18:25:55.474.
-	 Executed 1 test, with 1 failure (0 unexpected) in 509.287 (510.113) seconds
-** TEST FAILED **
-Exported 2 attachments for: DemoWalkUITests/testListenShowsListeningAndStops():
-File: 38B61853-841D-4714-882A-FF987358BB9B.txt, suggested name: "Complete Issue Description.txt"
-File: EA54945C-EA97-49AF-A780-96F1F80C8EC3.txt, suggested name: "Spindump_0_760F5EC5-E896-4325-89B8-4EE97EAEBDC8.txt"
-
-Generated manifest file with attachment details: /Users/runner/work/personalized_communication_companion/personalized_communication_companion/build/listen-ios26-attachments/manifest.json
-failure screenshots:        0
-log query 1 found no listen lines
-getpwuid_r did not find a match for uid 501
-Timestamp               Ty Process[PID:TID]
-log query 2 found no listen lines
-getpwuid_r did not find a match for uid 501
-Timestamp               Ty Process[PID:TID]
-log query 3 found no listen lines
-getpwuid_r did not find a match for uid 501
-Timestamp               Ty Process[PID:TID]
+    iPhone 16 (2942BD10-C563-4BB4-8239-B1EA36C8244F) (Booted) 
+test exit 0
+2026-12-30 18:49:55.377 xcodebuild[16327:51424] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+	 Executed 1 test, with 0 failures (0 unexpected) in 40.557 (40.559) seconds
+	 Executed 1 test, with 0 failures (0 unexpected) in 40.557 (40.561) seconds
+	 Executed 1 test, with 0 failures (0 unexpected) in 40.557 (40.563) seconds
+** TEST SUCCEEDED **
+2026-12-30 18:50:15.828 Df Selvo[21635:fb61] [com.emilykenney.selvo:listen] Asking for speech and microphone permission
+2026-12-30 18:50:20.996 Df Selvo[21635:fb61] [com.emilykenney.selvo:listen] Starting recognition, on device: true, sample rate 48000.000000
+2026-12-30 18:50:29.061 Df Selvo[21635:fb61] [com.emilykenney.selvo:listen] Stopped listening
+2026-12-30 18:50:29.164 Df Selvo[21635:fb61] [com.emilykenney.selvo:listen] Recognition session ended: kAFAssistantErrorDomain 1110
+2026-12-30 18:50:29.625 Df Selvo[21635:fb61] [com.emilykenney.selvo:listen] Stopped listening
