@@ -1,53 +1,55 @@
-2026-12-29 22:00:16.587129+0000 Selvo[5349:21739] [catalog] Query for com.apple.MobileAsset.VoiceServicesVocalizerVoice failed: 2
-2026-12-29 22:00:16.588675+0000 Selvo[5349:21739] [asset] #FactoryInstall Unable to query results, error: 5
-2026-12-29 22:00:16.603322+0000 Selvo[5349:21739] [catalog] Query for com.apple.MobileAsset.VoiceServices.GryphonVoice failed: 2
-2026-12-29 22:00:16.604765+0000 Selvo[5349:21739] [catalog] Query for com.apple.MobileAsset.VoiceServices.CustomVoice failed: 2
-Test Suite 'All tests' started at 2026-12-29 22:00:19.886.
-Test Suite 'SelvoTests.xctest' started at 2026-12-29 22:00:19.887.
-Test Suite 'ComponentSizingTests' started at 2026-12-29 22:00:19.887.
-Test Suite 'ComponentSizingTests' passed at 2026-12-29 22:00:20.291.
-	 Executed 8 tests, with 0 failures (0 unexpected) in 0.247 (0.403) seconds
-Test Suite 'LaunchTests' started at 2026-12-29 22:00:20.291.
-Test Suite 'LaunchTests' passed at 2026-12-29 22:00:20.575.
-	 Executed 3 tests, with 0 failures (0 unexpected) in 0.282 (0.283) seconds
-Test Suite 'NavigationTests' started at 2026-12-29 22:00:20.772.
-Test Suite 'NavigationTests' passed at 2026-12-29 22:00:20.790.
-	 Executed 2 tests, with 0 failures (0 unexpected) in 0.017 (0.018) seconds
-Test Suite 'ScreenshotTests' started at 2026-12-29 22:00:20.791.
-2026-12-29 22:00:20.877845+0000 Selvo[5349:21741] fopen failed for data file: errno = 2 (No such file or directory)
-2026-12-29 22:00:21.414186+0000 Selvo[5349:21741] fopen failed for data file: errno = 2 (No such file or directory)
-2026-12-29 22:00:36.301300+0000 Selvo[5349:22427] [catalog] Query for com.apple.MobileAsset.VoiceServicesVocalizerVoice failed: 2
-2026-12-29 22:00:36.307337+0000 Selvo[5349:22427] [catalog] Query for com.apple.MobileAsset.VoiceServices.GryphonVoice failed: 2
-2026-12-29 22:00:36.311287+0000 Selvo[5349:22427] [catalog] Query for com.apple.MobileAsset.VoiceServices.CustomVoice failed: 2
-Test Suite 'ScreenshotTests' passed at 2026-12-29 22:00:37.512.
-	 Executed 13 tests, with 0 failures (0 unexpected) in 13.604 (16.721) seconds
-Test Suite 'SpeakTests' started at 2026-12-29 22:00:37.512.
-Test Suite 'SpeakTests' passed at 2026-12-29 22:00:38.306.
-	 Executed 2 tests, with 0 failures (0 unexpected) in 0.384 (0.794) seconds
-Test Suite 'SpeechFileProbeTests' started at 2026-12-29 22:00:38.306.
-2026-12-29 22:00:38.590689+0000 Selvo[5349:21736] [catalog] Query for com.apple.MobileAsset.VoiceServicesVocalizerVoice failed: 2
-Test Suite 'SpeechFileProbeTests' passed at 2026-12-29 22:00:41.388.
-	 Executed 1 test, with 0 failures (0 unexpected) in 3.081 (3.081) seconds
-Test Suite 'SpeechProbeTests' started at 2026-12-29 22:00:41.388.
-Test Suite 'SpeechProbeTests' passed at 2026-12-29 22:00:41.616.
-	 Executed 1 test, with 0 failures (0 unexpected) in 0.002 (0.227) seconds
-Test Suite 'SelvoTests.xctest' passed at 2026-12-29 22:00:41.616.
-	 Executed 30 tests, with 0 failures (0 unexpected) in 17.616 (21.729) seconds
-Test Suite 'All tests' passed at 2026-12-29 22:00:41.617.
-	 Executed 30 tests, with 0 failures (0 unexpected) in 17.616 (21.731) seconds
-Test Suite 'All tests' started at 2026-12-29 22:01:10.765.
-Test Suite 'SelvoUITests.xctest' started at 2026-12-29 22:01:10.766.
-Test Suite 'AccessibilityAuditUITests' started at 2026-12-29 22:01:10.767.
-Test Suite 'AccessibilityAuditUITests' passed at 2026-12-29 22:03:34.233.
-	 Executed 5 tests, with 0 failures (0 unexpected) in 143.461 (143.466) seconds
-Test Suite 'CoreFlowUITests' started at 2026-12-29 22:03:34.239.
-Test Suite 'CoreFlowUITests' passed at 2026-12-29 22:05:43.038.
-	 Executed 5 tests, with 0 failures (0 unexpected) in 128.795 (128.799) seconds
-Test Suite 'DemoWalkUITests' started at 2026-12-29 22:05:43.038.
-Test Suite 'DemoWalkUITests' passed at 2026-12-29 22:07:34.461.
-	 Executed 5 tests, with 0 failures (0 unexpected) in 111.419 (111.422) seconds
-Test Suite 'SelvoUITests.xctest' passed at 2026-12-29 22:07:34.462.
-	 Executed 15 tests, with 0 failures (0 unexpected) in 383.676 (383.696) seconds
-Test Suite 'All tests' passed at 2026-12-29 22:07:34.463.
-	 Executed 15 tests, with 0 failures (0 unexpected) in 383.676 (383.698) seconds
+2026-12-29 23:58:45.076871+0000 Selvo[3696:16381] [catalog] Query for com.apple.MobileAsset.VoiceServicesVocalizerVoice failed: 2
+2026-12-29 23:58:45.077388+0000 Selvo[3696:16381] [asset] #FactoryInstall Unable to query results, error: 5
+2026-12-29 23:58:45.085505+0000 Selvo[3696:16381] [catalog] Query for com.apple.MobileAsset.VoiceServices.GryphonVoice failed: 2
+2026-12-29 23:58:45.086657+0000 Selvo[3696:16381] [catalog] Query for com.apple.MobileAsset.VoiceServices.CustomVoice failed: 2
+Test Suite 'All tests' started at 2026-12-29 23:58:47.697.
+Test Suite 'SelvoTests.xctest' started at 2026-12-29 23:58:47.698.
+Test Suite 'ComponentSizingTests' started at 2026-12-29 23:58:47.698.
+Test Suite 'ComponentSizingTests' passed at 2026-12-29 23:58:47.820.
+	 Executed 8 tests, with 0 failures (0 unexpected) in 0.105 (0.122) seconds
+Test Suite 'LaunchTests' started at 2026-12-29 23:58:47.821.
+Test Suite 'LaunchTests' passed at 2026-12-29 23:58:48.958.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.041 (1.138) seconds
+Test Suite 'NavigationTests' started at 2026-12-29 23:58:48.959.
+Test Suite 'NavigationTests' passed at 2026-12-29 23:58:48.979.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.019 (0.020) seconds
+Test Suite 'ScreenshotTests' started at 2026-12-29 23:58:49.065.
+2026-12-29 23:58:49.164807+0000 Selvo[3696:16381] fopen failed for data file: errno = 2 (No such file or directory)
+2026-12-29 23:58:49.961542+0000 Selvo[3696:16381] fopen failed for data file: errno = 2 (No such file or directory)
+2026-12-29 23:58:53.037603+0000 Selvo[3696:16551] [catalog] Query for com.apple.MobileAsset.VoiceServicesVocalizerVoice failed: 2
+2026-12-29 23:58:53.045869+0000 Selvo[3696:16551] [catalog] Query for com.apple.MobileAsset.VoiceServices.GryphonVoice failed: 2
+2026-12-29 23:58:53.049855+0000 Selvo[3696:16551] [catalog] Query for com.apple.MobileAsset.VoiceServices.CustomVoice failed: 2
+Test Suite 'ScreenshotTests' passed at 2026-12-29 23:58:53.963.
+	 Executed 13 tests, with 0 failures (0 unexpected) in 4.665 (4.899) seconds
+Test Suite 'SpeakTests' started at 2026-12-29 23:58:53.964.
+Test Suite 'SpeakTests' passed at 2026-12-29 23:58:54.456.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.268 (0.492) seconds
+Test Suite 'SpeechFileProbeTests' started at 2026-12-29 23:58:54.456.
+2026-12-29 23:58:54.814350+0000 Selvo[3696:16380] [catalog] Query for com.apple.MobileAsset.VoiceServicesVocalizerVoice failed: 2
+2026-12-29 23:58:54.820796+0000 Selvo[3696:16380] [catalog] Query for com.apple.MobileAsset.VoiceServices.GryphonVoice failed: 2
+2026-12-29 23:58:54.825411+0000 Selvo[3696:16380] [catalog] Query for com.apple.MobileAsset.VoiceServices.CustomVoice failed: 2
+Test Suite 'SpeechFileProbeTests' passed at 2026-12-29 23:58:58.102.
+	 Executed 1 test, with 0 failures (0 unexpected) in 3.645 (3.646) seconds
+Test Suite 'SpeechProbeTests' started at 2026-12-29 23:58:58.185.
+Test Suite 'SpeechProbeTests' passed at 2026-12-29 23:58:58.186.
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+Test Suite 'SelvoTests.xctest' passed at 2026-12-29 23:58:58.186.
+	 Executed 30 tests, with 0 failures (0 unexpected) in 8.744 (10.488) seconds
+Test Suite 'All tests' passed at 2026-12-29 23:58:58.186.
+	 Executed 30 tests, with 0 failures (0 unexpected) in 8.744 (10.489) seconds
+Test Suite 'All tests' started at 2026-12-29 23:59:25.631.
+Test Suite 'SelvoUITests.xctest' started at 2026-12-29 23:59:25.632.
+Test Suite 'AccessibilityAuditUITests' started at 2026-12-29 23:59:25.632.
+Test Suite 'AccessibilityAuditUITests' passed at 2026-12-30 00:01:53.867.
+	 Executed 5 tests, with 0 failures (0 unexpected) in 148.232 (148.235) seconds
+Test Suite 'CoreFlowUITests' started at 2026-12-30 00:01:53.868.
+Test Suite 'CoreFlowUITests' passed at 2026-12-30 00:03:48.478.
+	 Executed 5 tests, with 0 failures (0 unexpected) in 114.608 (114.610) seconds
+Test Suite 'DemoWalkUITests' started at 2026-12-30 00:03:48.478.
+Test Suite 'DemoWalkUITests' passed at 2026-12-30 00:05:40.215.
+	 Executed 5 tests, with 0 failures (0 unexpected) in 111.734 (111.737) seconds
+Test Suite 'SelvoUITests.xctest' passed at 2026-12-30 00:05:40.216.
+	 Executed 15 tests, with 0 failures (0 unexpected) in 374.575 (374.585) seconds
+Test Suite 'All tests' passed at 2026-12-30 00:05:40.217.
+	 Executed 15 tests, with 0 failures (0 unexpected) in 374.575 (374.586) seconds
 ** TEST SUCCEEDED **
