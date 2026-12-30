@@ -5044,3 +5044,19 @@ Main started at a2b9c33 (docs only). No code or workflow changes in this run. Pa
 
 ### Needs Emily
 - Unchanged from Dec 18 run 1.
+
+## 2026-12-30, build run 3 (11:55 Central start): scheduled iOS 26.2 Listen job red, rerun green; no code changes
+
+Main started at e319925 (docs only). No code or workflow changes in this run. Past Friday October 23, so no new features.
+
+### Verified, and how
+- e319925: CI https://github.com/emily-bradley/personalized_communication_companion/actions/runs/52785838022 green, including `scripts/demo.sh` on Xcode 16 and Xcode 26. Xcode 27 push run https://github.com/emily-bradley/personalized_communication_companion/actions/runs/52785838096 green. Run conclusions via `gh api`.
+- Today's scheduled Xcode 27 run https://github.com/emily-bradley/personalized_communication_companion/actions/runs/52804629210 fired at 17:39 UTC. Attempt 1: both iOS 27 jobs green, iOS 26.2 job red. Its demo step passed ("Using the iOS 26.2 Simulator"). Then both Listen test attempts failed with "Timed out while launching application via Xcode" (test exit 65, 509 seconds), all three log queries returned no Selvo lines, and the step hit its 30 minute limit. The cause was read from `listen-ios26.txt` on the `ci-screenshots` branch (7b2852c), because the step prints nothing until it ends. This is the Nov 2 runner stall already on the retry list; nothing points at Selvo.
+- I reran only the failed job via `rerun-failed-jobs`. Attempt 2 passed: demo step 13 minutes, Listen step under 3 minutes, log shows `test exit 0` and "Starting recognition, on device: true". The run is now success.
+- No unchecked PLAN.md items. No screens changed, so no screenshots were reviewed.
+
+### Next
+- Keep reading the scheduled Xcode 27 runs. If the iOS 26.2 Listen step times out on app launch again even after a rerun, consider having the step `cat` `listen-ios26.txt` before the log queries, so the cause shows in the job log and not only on `ci-screenshots`.
+
+### Needs Emily
+- Unchanged from Dec 18 run 1.
