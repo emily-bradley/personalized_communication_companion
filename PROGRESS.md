@@ -5135,3 +5135,18 @@ Main started at eb8fcf4 (docs only). No code or workflow changes in this run. Pa
 
 ### Needs Emily
 - Unchanged from Dec 18 run 1.
+
+## 2026-12-31, build run 3 (11:55 Central start): main green on every push job; no changes
+
+Main started at 60551ec (docs only). No code or workflow changes in this run. Past Friday October 23, so no new features; nothing red on push to fix.
+
+### Verified, and how
+- 60551ec: CI https://github.com/emily-bradley/personalized_communication_companion/actions/runs/52994809865 green, including `scripts/demo.sh` on Xcode 16 and Xcode 26 and the Xcode 26 TestFlight SDK build. Xcode 27 push run https://github.com/emily-bradley/personalized_communication_companion/actions/runs/52994809794 green, including `scripts/demo.sh` on Xcode 27. Job conclusions via `gh api`.
+- Today's scheduled Xcode 27 run https://github.com/emily-bradley/personalized_communication_companion/actions/runs/53012044988: build and test and `scripts/demo.sh (Xcode 27)` passed first time. The iOS 26.2 job's demo step showed "cancelled" after 58 minutes (past its 50 minute step timeout) and GitHub kept no log (BlobNotFound), the same runner flake seen before. I reran the failed job once with `rerun-failed-jobs`; the rerun passed every step, including Listen on iOS 26.2 and the ci-screenshots publish. Run now success.
+- No unchecked PLAN.md items. No screens changed, so no screenshots were reviewed.
+
+### Next
+- Keep reading the scheduled Xcode 27 runs; nothing else is open.
+
+### Needs Emily
+- Unchanged from Dec 18 run 1.
