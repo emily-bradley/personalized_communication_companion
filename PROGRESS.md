@@ -5210,3 +5210,18 @@ Main started at 477deb7 (docs only). No code or workflow changes in this run. Pa
 
 ### Needs Emily
 - Unchanged from Dec 18 run 1.
+
+## 2027-01-01, build run 2 (09:55 Central start): main green on every push job; no changes
+
+Main started at 63f7afb (docs only). No code or workflow changes in this run. Past Friday October 23, so no new features; nothing red to fix.
+
+### Verified, and how
+- 63f7afb: CI https://github.com/emily-bradley/personalized_communication_companion/actions/runs/53148132643 green, including `scripts/demo.sh` on Xcode 16 and Xcode 26 and the Xcode 26 TestFlight SDK build. Xcode 27 push run https://github.com/emily-bradley/personalized_communication_companion/actions/runs/53148132580 green, including `scripts/demo.sh` on Xcode 27. Conclusions via `gh api`.
+- Today's scheduled Xcode 27 run had not started by 15:57 UTC (recent days started it between 17:39 and 17:58 UTC). The latest scheduled run, https://github.com/emily-bradley/personalized_communication_companion/actions/runs/53012044988, is success.
+- No unchecked PLAN.md items. No screens changed, so no screenshots were reviewed.
+
+### Next
+- Read today's scheduled Xcode 27 run once it finishes; nothing else is open.
+
+### Needs Emily
+- Unchanged from Dec 18 run 1.
