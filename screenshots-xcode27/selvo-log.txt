@@ -1,2 +1,12 @@
 getpwuid_r did not find a match for uid 501
 Timestamp               Ty Process[PID:TID]
+2027-01-02 00:13:14.707 Df Selvo[18300:dfd4] [com.emilykenney.selvo:listen] Asking for speech and microphone permission
+2027-01-02 00:13:22.037 Df Selvo[18300:dfd4] [com.emilykenney.selvo:listen] Starting recognition, on device: true, sample rate 48000.000000
+2027-01-02 00:13:22.149 Df Selvo[18300:dfd4] [com.emilykenney.selvo:listen] Recognition session ended: kLSRErrorDomain 300
+2027-01-02 00:13:22.816 Df Selvo[18300:dfd4] [com.emilykenney.selvo:listen] Starting recognition, on device: true, sample rate 48000.000000
+2027-01-02 00:13:22.833 Df Selvo[18300:dfd4] [com.emilykenney.selvo:listen] Recognition session ended: kLSRErrorDomain 300
+2027-01-02 00:13:23.168 Df Selvo[18300:dfd4] [com.emilykenney.selvo:listen] Starting recognition, on device: true, sample rate 48000.000000
+2027-01-02 00:13:23.188 Df Selvo[18300:dfd4] [com.emilykenney.selvo:listen] Recognition session ended: kLSRErrorDomain 300
+2027-01-02 00:13:23.188 E  Selvo[18300:dfd4] [com.emilykenney.selvo:listen] Listening is not available: recognition sessions failed three times in a row as they started
+2027-01-02 00:13:26.525 Df Selvo[18300:dfd4] [com.emilykenney.selvo:listen] Stopped listening
+2027-01-02 00:13:27.059 Df Selvo[18300:dfd4] [com.emilykenney.selvo:listen] Stopped listening
